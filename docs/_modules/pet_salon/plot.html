@@ -1,22 +1,20 @@
+
+
 <!DOCTYPE html>
 <html class="writer-html5" lang="en" data-content_root="../../">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>pet_salon.plot &mdash; pet_salon 0.0.4 documentation</title>
-      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=80d5e7a1" />
-      <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=19f00094" />
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
 
   
-  <!--[if lt IE 9]>
-    <script src="../../_static/js/html5shiv.min.js"></script>
-  <![endif]-->
-  
-        <script src="../../_static/jquery.js?v=5d32c60e"></script>
-        <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-        <script src="../../_static/documentation_options.js?v=8c5712d9"></script>
-        <script src="../../_static/doctools.js?v=9a2dae69"></script>
-        <script src="../../_static/sphinx_highlight.js?v=dc90522c"></script>
+      <script src="../../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../../_static/documentation_options.js?v=8c5712d9"></script>
+      <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../../_static/js/theme.js"></script>
     <link rel="index" title="Index" href="../../genindex.html" />
     <link rel="search" title="Search" href="../../search.html" /> 
@@ -33,9 +31,6 @@
           <a href="../../index.html" class="icon icon-home">
             pet_salon
           </a>
-              <div class="version">
-                0.0.4
-              </div>
 <div role="search">
   <form id="rtd-search-form" class="wy-form" action="../../search.html" method="get">
     <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
@@ -93,7 +88,7 @@
 <span class="c1">#  along with pet_salon. If not, see &lt;https://www.gnu.org/licenses/&gt;.</span>
 <span class="c1"># ********************************************************************</span>
 
-<span class="sd">&#39;&#39;&#39;</span>
+<span class="sd">'''</span>
 <span class="sd">This module provides functionality for choosing colors for labels in plots.</span>
 
 <span class="sd">A `ColorChooser` is a function or class that takes as input a label and returns a color. </span>
@@ -123,9 +118,9 @@
 <span class="sd">    sage: from pet_salon.plot import get_color, set_color</span>
 <span class="sd">    sage: get_color(0)</span>
 <span class="sd">    (1.0, 0.25, 0.25)</span>
-<span class="sd">    sage: set_color(&#39;g&#39;, &#39;green&#39;)</span>
-<span class="sd">    sage: get_color(&#39;g&#39;)</span>
-<span class="sd">    &#39;green&#39;</span>
+<span class="sd">    sage: set_color('g', 'green')</span>
+<span class="sd">    sage: get_color('g')</span>
+<span class="sd">    'green'</span>
 
 <span class="sd">    sage: from pet_salon.plot import ROTATION_INTEGER_COLOR_CHOOSER</span>
 <span class="sd">    sage: from sage.misc.functional import sqrt</span>
@@ -133,86 +128,86 @@
 <span class="sd">    sage: ROTATION_INTEGER_COLOR_CHOOSER.change_parameters(s=1, v=1, r=sqrt(2)-1)</span>
 <span class="sd">    sage: get_color(0)</span>
 <span class="sd">    (1.0, 0.0, 0.0)</span>
-<span class="sd">&#39;&#39;&#39;</span>
+<span class="sd">'''</span>
 
-<span class="kn">from</span> <span class="nn">collections.abc</span> <span class="kn">import</span> <span class="n">Mapping</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">collections.abc</span><span class="w"> </span><span class="kn">import</span> <span class="n">Mapping</span>
 
-<span class="kn">from</span> <span class="nn">sage.functions.other</span> <span class="kn">import</span> <span class="n">floor</span>
-<span class="kn">from</span> <span class="nn">sage.misc.abstract_method</span> <span class="kn">import</span> <span class="n">abstract_method</span>
-<span class="kn">from</span> <span class="nn">sage.misc.cachefunc</span> <span class="kn">import</span> <span class="n">cached_method</span>
-<span class="kn">from</span> <span class="nn">sage.misc.prandom</span> <span class="kn">import</span> <span class="n">random</span>
-<span class="kn">from</span> <span class="nn">sage.plot.colors</span> <span class="kn">import</span> <span class="n">hue</span>
-<span class="kn">from</span> <span class="nn">sage.plot.text</span> <span class="kn">import</span> <span class="n">text</span>
-<span class="kn">from</span> <span class="nn">sage.rings.real_double</span> <span class="kn">import</span> <span class="n">RDF</span>
-<span class="kn">from</span> <span class="nn">sage.rings.integer_ring</span> <span class="kn">import</span> <span class="n">ZZ</span>
-<span class="kn">from</span> <span class="nn">sage.symbolic.constants</span> <span class="kn">import</span> <span class="n">golden_ratio</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">sage.functions.other</span><span class="w"> </span><span class="kn">import</span> <span class="n">floor</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">sage.misc.abstract_method</span><span class="w"> </span><span class="kn">import</span> <span class="n">abstract_method</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">sage.misc.cachefunc</span><span class="w"> </span><span class="kn">import</span> <span class="n">cached_method</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">sage.misc.prandom</span><span class="w"> </span><span class="kn">import</span> <span class="n">random</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">sage.plot.colors</span><span class="w"> </span><span class="kn">import</span> <span class="n">hue</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">sage.plot.text</span><span class="w"> </span><span class="kn">import</span> <span class="n">text</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">sage.rings.real_double</span><span class="w"> </span><span class="kn">import</span> <span class="n">RDF</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">sage.rings.integer_ring</span><span class="w"> </span><span class="kn">import</span> <span class="n">ZZ</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">sage.symbolic.constants</span><span class="w"> </span><span class="kn">import</span> <span class="n">golden_ratio</span>
 
 <div class="viewcode-block" id="ColorChooser">
 <a class="viewcode-back" href="../../pet_salon.plot.html#pet_salon.plot.ColorChooser">[docs]</a>
-<span class="k">class</span> <span class="nc">ColorChooser</span><span class="p">:</span>
-<span class="w">    </span><span class="sd">&#39;&#39;&#39;Abstract class to choose a color for a provided label.&#39;&#39;&#39;</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">ColorChooser</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">'''Abstract class to choose a color for a provided label.'''</span>
     
     <span class="nd">@abstract_method</span>
-    <span class="k">def</span> <span class="fm">__call__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">label</span><span class="p">):</span>
-<span class="w">        </span><span class="sd">&#39;&#39;&#39;Return a choice of a color for the provided label.</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__call__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">label</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">'''Return a choice of a color for the provided label.</span>
 <span class="sd">        </span>
-<span class="sd">        If there is no way to choose a color, a `TypeError` or `ValueError` should be raised.&#39;&#39;&#39;</span>
+<span class="sd">        If there is no way to choose a color, a `TypeError` or `ValueError` should be raised.'''</span>
         <span class="k">pass</span></div>
 
 
 <div class="viewcode-block" id="DeclareColorChooser">
 <a class="viewcode-back" href="../../pet_salon.plot.html#pet_salon.plot.DeclareColorChooser">[docs]</a>
-<span class="k">class</span> <span class="nc">DeclareColorChooser</span><span class="p">(</span><span class="n">ColorChooser</span><span class="p">):</span>
-<span class="w">    </span><span class="sa">r</span><span class="sd">&#39;&#39;&#39;This chooser lets the programmer explicitly choose a color for each label.&#39;&#39;&#39;</span>
-    <span class="k">def</span> <span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">DeclareColorChooser</span><span class="p">(</span><span class="n">ColorChooser</span><span class="p">):</span>
+<span class="w">    </span><span class="sa">r</span><span class="sd">'''This chooser lets the programmer explicitly choose a color for each label.'''</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">_label_to_color</span> <span class="o">=</span> <span class="nb">dict</span><span class="p">()</span>
 
 <div class="viewcode-block" id="DeclareColorChooser.set">
 <a class="viewcode-back" href="../../pet_salon.plot.html#pet_salon.plot.DeclareColorChooser.set">[docs]</a>
-    <span class="k">def</span> <span class="nf">set</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">label</span><span class="p">,</span> <span class="n">color</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">set</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">label</span><span class="p">,</span> <span class="n">color</span><span class="p">):</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">_label_to_color</span><span class="p">[</span><span class="n">label</span><span class="p">]</span> <span class="o">=</span> <span class="n">color</span></div>
 
 
-    <span class="k">def</span> <span class="fm">__call__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">label</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__call__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">label</span><span class="p">):</span>
         <span class="k">try</span><span class="p">:</span>
             <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">_label_to_color</span><span class="p">[</span><span class="n">label</span><span class="p">]</span>
         <span class="k">except</span> <span class="ne">KeyError</span><span class="p">:</span>
-            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s1">&#39;Color for label not yet declared.&#39;</span><span class="p">)</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s1">'Color for label not yet declared.'</span><span class="p">)</span>
 
-    <span class="k">def</span> <span class="fm">__repr__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
-        <span class="k">return</span> <span class="s1">&#39;DeclareColorChooser&#39;</span></div>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__repr__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="k">return</span> <span class="s1">'DeclareColorChooser'</span></div>
 
 
 <span class="n">DECLARE_COLOR_CHOOSER</span> <span class="o">=</span> <span class="n">DeclareColorChooser</span><span class="p">()</span>
 
 <div class="viewcode-block" id="RandomColorChooser">
 <a class="viewcode-back" href="../../pet_salon.plot.html#pet_salon.plot.RandomColorChooser">[docs]</a>
-<span class="k">class</span> <span class="nc">RandomColorChooser</span><span class="p">(</span><span class="n">ColorChooser</span><span class="p">):</span>
-<span class="w">    </span><span class="sa">r</span><span class="sd">&#39;&#39;&#39;Generates random colors with prechosen saturation and value.&#39;&#39;&#39;</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">RandomColorChooser</span><span class="p">(</span><span class="n">ColorChooser</span><span class="p">):</span>
+<span class="w">    </span><span class="sa">r</span><span class="sd">'''Generates random colors with prechosen saturation and value.'''</span>
 
-    <span class="k">def</span> <span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">s</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">v</span><span class="o">=</span><span class="mi">1</span><span class="p">):</span>
-<span class="w">        </span><span class="sa">r</span><span class="sd">&#39;&#39;&#39;Construct a random color chooser with the provided saturation `s` and value `v`.&#39;&#39;&#39;</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">s</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">v</span><span class="o">=</span><span class="mi">1</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">'''Construct a random color chooser with the provided saturation `s` and value `v`.'''</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">_s</span> <span class="o">=</span> <span class="n">s</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">_v</span> <span class="o">=</span> <span class="n">v</span>
 
     <span class="nd">@cached_method</span>
-    <span class="k">def</span> <span class="fm">__call__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">label</span><span class="p">):</span>
-<span class="w">        </span><span class="sa">r</span><span class="sd">&#39;&#39;&#39;Generate a random color.&#39;&#39;&#39;</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__call__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">label</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">'''Generate a random color.'''</span>
         <span class="k">return</span> <span class="n">hue</span><span class="p">(</span><span class="n">random</span><span class="p">(),</span> <span class="bp">self</span><span class="o">.</span><span class="n">_s</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">_v</span><span class="p">)</span>
 
-    <span class="k">def</span> <span class="fm">__repr__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
-        <span class="k">return</span> <span class="sa">f</span><span class="s1">&#39;RandomColorChooser(s=</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">_s</span><span class="si">}</span><span class="s1">, v=</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">_v</span><span class="si">}</span><span class="s1">)&#39;</span></div>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__repr__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="k">return</span> <span class="sa">f</span><span class="s1">'RandomColorChooser(s=</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">_s</span><span class="si">}</span><span class="s1">, v=</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">_v</span><span class="si">}</span><span class="s1">)'</span></div>
 
 
 
 <div class="viewcode-block" id="RotationIntegerColorChooser">
 <a class="viewcode-back" href="../../pet_salon.plot.html#pet_salon.plot.RotationIntegerColorChooser">[docs]</a>
-<span class="k">class</span> <span class="nc">RotationIntegerColorChooser</span><span class="p">(</span><span class="n">ColorChooser</span><span class="p">):</span>
-<span class="w">    </span><span class="sa">r</span><span class="sd">&#39;&#39;&#39;Generates colors for integer labels using a rotation and hue.&#39;&#39;&#39;</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">RotationIntegerColorChooser</span><span class="p">(</span><span class="n">ColorChooser</span><span class="p">):</span>
+<span class="w">    </span><span class="sa">r</span><span class="sd">'''Generates colors for integer labels using a rotation and hue.'''</span>
 
-    <span class="k">def</span> <span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">s</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">v</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">r</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
-<span class="w">        </span><span class="sa">r</span><span class="sd">&#39;&#39;&#39;Construct a random color chooser with the provided saturation `s` and value `v`,</span>
-<span class="sd">        and rotation given by `r` modulo one.&#39;&#39;&#39;</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">s</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">v</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">r</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">'''Construct a random color chooser with the provided saturation `s` and value `v`,</span>
+<span class="sd">        and rotation given by `r` modulo one.'''</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">_s</span> <span class="o">=</span> <span class="n">s</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">_v</span> <span class="o">=</span> <span class="n">v</span>
         <span class="k">if</span> <span class="n">r</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
@@ -222,21 +217,21 @@
 
 <div class="viewcode-block" id="RotationIntegerColorChooser.change_parameters">
 <a class="viewcode-back" href="../../pet_salon.plot.html#pet_salon.plot.RotationIntegerColorChooser.change_parameters">[docs]</a>
-    <span class="k">def</span> <span class="nf">change_parameters</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">s</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">v</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">r</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
-<span class="w">        </span><span class="sa">r</span><span class="sd">&#39;&#39;&#39;Change the saturation to `s` and the value to `v`.&#39;&#39;&#39;</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">change_parameters</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">s</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">v</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">r</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">'''Change the saturation to `s` and the value to `v`.'''</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">_s</span> <span class="o">=</span> <span class="n">s</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">_v</span> <span class="o">=</span> <span class="n">v</span>
         <span class="k">if</span> <span class="n">r</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
             <span class="bp">self</span><span class="o">.</span><span class="n">_r</span> <span class="o">=</span> <span class="n">RDF</span><span class="p">(</span><span class="n">r</span><span class="p">)</span></div>
 
 
-    <span class="k">def</span> <span class="fm">__call__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">integer_label</span><span class="p">):</span>
-<span class="w">        </span><span class="sa">r</span><span class="sd">&#39;&#39;&#39;Generate a random color.&#39;&#39;&#39;</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__call__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">integer_label</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">'''Generate a random color.'''</span>
         <span class="n">x</span> <span class="o">=</span> <span class="n">ZZ</span><span class="p">(</span><span class="n">integer_label</span><span class="p">)</span><span class="o">*</span><span class="bp">self</span><span class="o">.</span><span class="n">_r</span>
         <span class="k">return</span> <span class="n">hue</span><span class="p">(</span><span class="n">x</span> <span class="o">-</span> <span class="n">floor</span><span class="p">(</span><span class="n">x</span><span class="p">),</span> <span class="bp">self</span><span class="o">.</span><span class="n">_s</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">_v</span><span class="p">)</span>
 
-    <span class="k">def</span> <span class="fm">__repr__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
-        <span class="k">return</span> <span class="sa">f</span><span class="s1">&#39;RotationIntegerColorChooser(s=</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">_s</span><span class="si">}</span><span class="s1">, v=</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">_v</span><span class="si">}</span><span class="s1">, r=</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">_r</span><span class="si">}</span><span class="s1">)&#39;</span></div>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__repr__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="k">return</span> <span class="sa">f</span><span class="s1">'RotationIntegerColorChooser(s=</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">_s</span><span class="si">}</span><span class="s1">, v=</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">_v</span><span class="si">}</span><span class="s1">, r=</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">_r</span><span class="si">}</span><span class="s1">)'</span></div>
 
 
 <span class="n">ROTATION_INTEGER_COLOR_CHOOSER</span> <span class="o">=</span> <span class="n">RotationIntegerColorChooser</span><span class="p">(</span><span class="n">s</span><span class="o">=</span><span class="mf">0.75</span><span class="p">)</span>
@@ -249,42 +244,42 @@
 
 <div class="viewcode-block" id="get_color">
 <a class="viewcode-back" href="../../pet_salon.plot.html#pet_salon.plot.get_color">[docs]</a>
-<span class="k">def</span> <span class="nf">get_color</span><span class="p">(</span><span class="n">label</span><span class="p">):</span>
-<span class="w">    </span><span class="sa">r</span><span class="sd">&#39;&#39;&#39;Get a color associated to a label.</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">get_color</span><span class="p">(</span><span class="n">label</span><span class="p">):</span>
+<span class="w">    </span><span class="sa">r</span><span class="sd">'''Get a color associated to a label.</span>
 <span class="sd">    </span>
 <span class="sd">    EXAMPLES::</span>
 
 <span class="sd">        sage: from pet_salon.plot import get_color</span>
 <span class="sd">        sage: get_color(0)</span>
 <span class="sd">        (1.0, 0.0, 0.0)</span>
-<span class="sd">    &#39;&#39;&#39;</span>
+<span class="sd">    '''</span>
     <span class="k">for</span> <span class="n">color_chooser</span> <span class="ow">in</span> <span class="n">COLOR_CHOOSERS</span><span class="p">:</span>
         <span class="k">try</span><span class="p">:</span>
             <span class="k">return</span> <span class="n">color_chooser</span><span class="p">(</span><span class="n">label</span><span class="p">)</span>
         <span class="k">except</span> <span class="p">(</span><span class="ne">ValueError</span><span class="p">,</span> <span class="ne">TypeError</span><span class="p">):</span>
             <span class="k">pass</span>
-    <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s1">&#39;Unable to select a color from available color choosers.&#39;</span><span class="p">)</span></div>
+    <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s1">'Unable to select a color from available color choosers.'</span><span class="p">)</span></div>
 
 
 <div class="viewcode-block" id="set_color">
 <a class="viewcode-back" href="../../pet_salon.plot.html#pet_salon.plot.set_color">[docs]</a>
-<span class="k">def</span> <span class="nf">set_color</span><span class="p">(</span><span class="n">label</span><span class="p">,</span> <span class="n">color</span><span class="p">):</span>
-<span class="w">    </span><span class="sa">r</span><span class="sd">&#39;&#39;&#39;Set the color associated to a label to the provided color.</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">set_color</span><span class="p">(</span><span class="n">label</span><span class="p">,</span> <span class="n">color</span><span class="p">):</span>
+<span class="w">    </span><span class="sa">r</span><span class="sd">'''Set the color associated to a label to the provided color.</span>
 <span class="sd">    </span>
 <span class="sd">    EXAMPLES::</span>
 
 <span class="sd">        sage: from pet_salon.plot import get_color, set_color</span>
-<span class="sd">        sage: set_color(&#39;g&#39;, &#39;green&#39;)</span>
-<span class="sd">        sage: get_color(&#39;g&#39;)</span>
-<span class="sd">        &#39;green&#39;</span>
-<span class="sd">    &#39;&#39;&#39;</span>
+<span class="sd">        sage: set_color('g', 'green')</span>
+<span class="sd">        sage: get_color('g')</span>
+<span class="sd">        'green'</span>
+<span class="sd">    '''</span>
     <span class="n">DECLARE_COLOR_CHOOSER</span><span class="o">.</span><span class="n">set</span><span class="p">(</span><span class="n">label</span><span class="p">,</span> <span class="n">color</span><span class="p">)</span></div>
 
 
 <div class="viewcode-block" id="plot_polytope_union">
 <a class="viewcode-back" href="../../pet_salon.plot.html#pet_salon.plot.plot_polytope_union">[docs]</a>
-<span class="k">def</span> <span class="nf">plot_polytope_union</span><span class="p">(</span><span class="n">union</span><span class="p">,</span> <span class="o">*</span><span class="n">args</span><span class="p">,</span> <span class="n">fill</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">point</span> <span class="o">=</span> <span class="kc">False</span><span class="p">,</span> <span class="n">line</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">labels</span> <span class="o">=</span> <span class="kc">False</span><span class="p">,</span> <span class="o">**</span><span class="n">kwds</span><span class="p">):</span>
-<span class="w">    </span><span class="sa">r</span><span class="sd">&#39;&#39;&#39;Plot the polytopes making up the union. The union must be 2- or 3-dimensional.</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">plot_polytope_union</span><span class="p">(</span><span class="n">union</span><span class="p">,</span> <span class="o">*</span><span class="n">args</span><span class="p">,</span> <span class="n">fill</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">point</span> <span class="o">=</span> <span class="kc">False</span><span class="p">,</span> <span class="n">line</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">labels</span> <span class="o">=</span> <span class="kc">False</span><span class="p">,</span> <span class="o">**</span><span class="n">kwds</span><span class="p">):</span>
+<span class="w">    </span><span class="sa">r</span><span class="sd">'''Plot the polytopes making up the union. The union must be 2- or 3-dimensional.</span>
 
 <span class="sd">    The important argument is `fill` which specifies how colors are chosen for the polytopes in the union.</span>
 <span class="sd">    By default (`fill = None`), we select colors randomly but consistently across runs using `get_color`.</span>
@@ -301,15 +296,15 @@
 <span class="sd">        sage: # Random cached colors:</span>
 <span class="sd">        sage: plot_polytope_union(union) # not tested</span>
 <span class="sd">        sage: # Chosen colors:</span>
-<span class="sd">        sage: plot_polytope_union(union, fill={0:&#39;red&#39;, 1:&#39;blue&#39;}, axes=False) # not tested</span>
+<span class="sd">        sage: plot_polytope_union(union, fill={0:'red', 1:'blue'}, axes=False) # not tested</span>
 
 <span class="sd">    Three dimensional example::</span>
 
 <span class="sd">        sage: from pet_salon import PolytopeUnions</span>
 <span class="sd">        sage: union = PolytopeUnions(3, QQ).an_element()</span>
 <span class="sd">        sage: plot_polytope_union(union) # not tested</span>
-<span class="sd">    &#39;&#39;&#39;</span>
-    <span class="k">assert</span> <span class="n">union</span><span class="o">.</span><span class="n">parent</span><span class="p">()</span><span class="o">.</span><span class="n">dimension</span><span class="p">()</span> <span class="ow">in</span> <span class="p">[</span><span class="mi">2</span><span class="p">,</span><span class="mi">3</span><span class="p">],</span> <span class="s1">&#39;This plot function only works in dimensions 2 and 3&#39;</span>
+<span class="sd">    '''</span>
+    <span class="k">assert</span> <span class="n">union</span><span class="o">.</span><span class="n">parent</span><span class="p">()</span><span class="o">.</span><span class="n">dimension</span><span class="p">()</span> <span class="ow">in</span> <span class="p">[</span><span class="mi">2</span><span class="p">,</span><span class="mi">3</span><span class="p">],</span> <span class="s1">'This plot function only works in dimensions 2 and 3'</span>
 
     <span class="n">fill_parameter</span> <span class="o">=</span> <span class="n">fill</span>
     <span class="k">if</span> <span class="n">union</span><span class="o">.</span><span class="n">intrinsic_dimension</span><span class="p">()</span> <span class="ow">in</span> <span class="p">[</span><span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">]:</span>
@@ -331,7 +326,7 @@
         <span class="k">else</span><span class="p">:</span>
             <span class="n">plt</span> <span class="o">=</span> <span class="n">plt2</span>
         <span class="k">if</span> <span class="n">labels</span><span class="p">:</span>
-            <span class="n">plt2</span> <span class="o">=</span> <span class="n">text</span><span class="p">(</span><span class="n">label</span><span class="p">,</span> <span class="n">p</span><span class="o">.</span><span class="n">center</span><span class="p">(),</span> <span class="n">color</span> <span class="o">=</span> <span class="s2">&quot;black&quot;</span><span class="p">)</span>
+            <span class="n">plt2</span> <span class="o">=</span> <span class="n">text</span><span class="p">(</span><span class="n">label</span><span class="p">,</span> <span class="n">p</span><span class="o">.</span><span class="n">center</span><span class="p">(),</span> <span class="n">color</span> <span class="o">=</span> <span class="s2">"black"</span><span class="p">)</span>
             <span class="n">plt</span> <span class="o">+=</span> <span class="n">plt2</span>
     <span class="k">return</span> <span class="n">plt</span></div>
 

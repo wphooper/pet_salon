@@ -1,3 +1,5 @@
+
+
 <!DOCTYPE html>
 <html class="writer-html5" lang="en" data-content_root="./">
 <head>
@@ -5,19 +7,15 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>pet_salon.immersion module &mdash; pet_salon 0.0.4 documentation</title>
-      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=80d5e7a1" />
-      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=19f00094" />
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
 
   
-  <!--[if lt IE 9]>
-    <script src="_static/js/html5shiv.min.js"></script>
-  <![endif]-->
-  
-        <script src="_static/jquery.js?v=5d32c60e"></script>
-        <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-        <script src="_static/documentation_options.js?v=8c5712d9"></script>
-        <script src="_static/doctools.js?v=9a2dae69"></script>
-        <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+      <script src="_static/jquery.js?v=5d32c60e"></script>
+      <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="_static/documentation_options.js?v=8c5712d9"></script>
+      <script src="_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="_static/js/theme.js"></script>
     <link rel="index" title="Index" href="genindex.html" />
     <link rel="search" title="Search" href="search.html" />
@@ -36,9 +34,6 @@
           <a href="index.html" class="icon icon-home">
             pet_salon
           </a>
-              <div class="version">
-                0.0.4
-              </div>
 <div role="search">
   <form id="rtd-search-form" class="wy-form" action="search.html" method="get">
     <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
@@ -133,8 +128,8 @@
 <span class="sig-prename descclassname"><span class="pre">pet_salon.immersion.</span></span><span class="sig-name descname"><span class="pre">Embeddings</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">ambient_union</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/pet_salon/immersion.html#Embeddings"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.immersion.Embeddings" title="Link to this definition"></a></dt>
 <dd><p>Construct the collection of embeddings into the provided ambient union.</p>
 <p>EXAMPLES:</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span> <span class="nn">pet_salon</span> <span class="kn">import</span> <span class="n">PolytopeUnions</span><span class="p">,</span> <span class="n">rectangle</span>
-<span class="n">sage</span><span class="p">:</span> <span class="kn">from</span> <span class="nn">pet_salon.immersion</span> <span class="kn">import</span> <span class="n">Embeddings</span>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">pet_salon</span><span class="w"> </span><span class="kn">import</span> <span class="n">PolytopeUnions</span><span class="p">,</span> <span class="n">rectangle</span>
+<span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">pet_salon.immersion</span><span class="w"> </span><span class="kn">import</span> <span class="n">Embeddings</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">U</span> <span class="o">=</span> <span class="n">PolytopeUnions</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="n">QQ</span><span class="p">)</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">union</span> <span class="o">=</span> <span class="n">U</span><span class="p">(</span><span class="n">rectangle</span><span class="p">(</span><span class="n">QQ</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">))</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">union</span>
@@ -157,7 +152,7 @@
 
 <dl class="py class">
 <dt class="sig sig-object py" id="pet_salon.immersion.Immersion">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">pet_salon.immersion.</span></span><span class="sig-name descname"><span class="pre">Immersion</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">parent</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">domain</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ambient_labels_mapping</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">subunion_labels_mapping</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">name</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/pet_salon/immersion.html#Immersion"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.immersion.Immersion" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pet_salon.immersion.</span></span><span class="sig-name descname"><span class="pre">Immersion</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">parent</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">domain</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ambient_labels_mapping</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">subunion_labels_mapping</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">name</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/pet_salon/immersion.html#Immersion"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.immersion.Immersion" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">Element</span></code></p>
 <dl class="py method">
 <dt class="sig sig-object py" id="pet_salon.immersion.Immersion.ambient_labels">
@@ -182,14 +177,14 @@ to polytopes that map into the polytope with the provided <cite>ambient_label</c
 
 <dl class="py class">
 <dt class="sig sig-object py" id="pet_salon.immersion.Immersions">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">pet_salon.immersion.</span></span><span class="sig-name descname"><span class="pre">Immersions</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">ambient_union</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">injective</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">surjective</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/pet_salon/immersion.html#Immersions"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.immersion.Immersions" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pet_salon.immersion.</span></span><span class="sig-name descname"><span class="pre">Immersions</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">ambient_union</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">injective</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">surjective</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/pet_salon/immersion.html#Immersions"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.immersion.Immersions" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">UniqueRepresentation</span></code>, <code class="xref py py-class docutils literal notranslate"><span class="pre">Parent</span></code></p>
 <p>Collection (parent) of the collection of immersions (or a restricted class of immersions) into a fixed disjoint union of polytopes.</p>
 <p>We call the fixed disjoint union the “ambient union.”</p>
 <p>EXAMPLES:</p>
 <p>Construct the trivial SurjectiveEmbedding:</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span> <span class="nn">pet_salon.immersion</span> <span class="kn">import</span> <span class="n">SurjectiveEmbeddings</span>
-<span class="n">sage</span><span class="p">:</span> <span class="kn">from</span> <span class="nn">pet_salon</span> <span class="kn">import</span> <span class="n">PolytopeUnions</span>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">pet_salon.immersion</span><span class="w"> </span><span class="kn">import</span> <span class="n">SurjectiveEmbeddings</span>
+<span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">pet_salon</span><span class="w"> </span><span class="kn">import</span> <span class="n">PolytopeUnions</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">U</span> <span class="o">=</span> <span class="n">PolytopeUnions</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="n">QQ</span><span class="p">)</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">union</span> <span class="o">=</span> <span class="n">U</span><span class="o">.</span><span class="n">an_element</span><span class="p">()</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">union</span>
@@ -249,18 +244,18 @@ to polytopes that map into the polytope with the provided <cite>ambient_label</c
 
 <dl class="py class">
 <dt class="sig sig-object py" id="pet_salon.immersion.ImmersionsCategory">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">pet_salon.immersion.</span></span><span class="sig-name descname"><span class="pre">ImmersionsCategory</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">options</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.immersion.ImmersionsCategory" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pet_salon.immersion.</span></span><span class="sig-name descname"><span class="pre">ImmersionsCategory</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">options</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.immersion.ImmersionsCategory" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">Category</span></code></p>
 <p>The category of polyhedral subsets together with an embedding in an ambient polyhedral union.</p>
 <p>EXAMPLES:</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span> <span class="nn">pet_salon.immersion</span> <span class="kn">import</span> <span class="n">ImmersionsCategory</span>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">pet_salon.immersion</span><span class="w"> </span><span class="kn">import</span> <span class="n">ImmersionsCategory</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">ImmersionsCategory</span><span class="p">()</span>
 <span class="n">Category</span> <span class="n">of</span> <span class="n">immersions</span> <span class="n">into</span> <span class="n">a</span> <span class="n">polytope</span> <span class="n">union</span>
 </pre></div>
 </div>
 <dl class="py class">
 <dt class="sig sig-object py" id="pet_salon.immersion.ImmersionsCategory.ElementMethods">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ElementMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.ElementMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.immersion.ImmersionsCategory.ElementMethods" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">ElementMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.ElementMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.immersion.ImmersionsCategory.ElementMethods" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
 <dl class="py method">
 <dt class="sig sig-object py" id="pet_salon.immersion.ImmersionsCategory.ElementMethods.ambient_labels">
@@ -295,8 +290,8 @@ the respective <a href="#id1"><span class="problematic" id="id2">`</span></a>Pol
 <p>If <cite>all</cite> is set to <cite>True</cite> we return an iterator over all preimages.</p>
 <p>This method just passes the call to <cite>find</cite> from the appropriate domain.</p>
 <p>EXAMPLES:</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span> <span class="nn">pet_salon.immersion</span> <span class="kn">import</span> <span class="n">Embeddings</span>
-<span class="n">sage</span><span class="p">:</span> <span class="kn">from</span> <span class="nn">pet_salon</span> <span class="kn">import</span> <span class="n">PolytopeUnions</span><span class="p">,</span> <span class="n">rectangle</span>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">pet_salon.immersion</span><span class="w"> </span><span class="kn">import</span> <span class="n">Embeddings</span>
+<span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">pet_salon</span><span class="w"> </span><span class="kn">import</span> <span class="n">PolytopeUnions</span><span class="p">,</span> <span class="n">rectangle</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">U</span> <span class="o">=</span> <span class="n">PolytopeUnions</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="n">QQ</span><span class="p">)</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">union</span> <span class="o">=</span> <span class="n">U</span><span class="p">({</span><span class="mi">0</span><span class="p">:</span> <span class="n">rectangle</span><span class="p">(</span><span class="n">QQ</span><span class="p">,</span><span class="mi">0</span><span class="p">,</span><span class="mi">1</span><span class="p">,</span><span class="mi">0</span><span class="p">,</span><span class="mi">1</span><span class="p">)})</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">E</span> <span class="o">=</span> <span class="n">Embeddings</span><span class="p">(</span><span class="n">union</span><span class="p">)</span>
@@ -325,7 +320,7 @@ the respective <a href="#id1"><span class="problematic" id="id2">`</span></a>Pol
 <p>You may set <cite>surjective</cite> to <cite>True</cite> to declare that the restriction is surjective. This is currently not checked.</p>
 <p>Currently, only restricting the domain labels is implemented.</p>
 <p>EXAMPLES:</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span> <span class="nn">pet_salon.pam_examples</span> <span class="kn">import</span> <span class="n">integer_multiplication</span>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">pet_salon.pam_examples</span><span class="w"> </span><span class="kn">import</span> <span class="n">integer_multiplication</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">se</span> <span class="o">=</span>  <span class="o">~</span><span class="n">integer_multiplication</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="n">QQ</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span><span class="o">.</span><span class="n">partition</span><span class="p">()</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">se</span>
 <span class="n">Surjective</span> <span class="n">embedding</span> <span class="n">of</span> <span class="mi">4</span> <span class="n">small</span> <span class="mi">2</span><span class="o">-</span><span class="n">cubes</span> <span class="n">into</span> <span class="mi">2</span><span class="o">-</span><span class="n">cube</span>
@@ -361,11 +356,11 @@ included in the mapping.</p>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="pet_salon.immersion.ImmersionsCategory.Injective">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">Injective</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">options</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Injective"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.immersion.ImmersionsCategory.Injective" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">Injective</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">options</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Injective"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.immersion.ImmersionsCategory.Injective" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">CategoryWithAxiom</span></code></p>
 <dl class="py class">
 <dt class="sig sig-object py" id="pet_salon.immersion.ImmersionsCategory.Injective.ElementMethods">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ElementMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Injective.ElementMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.immersion.ImmersionsCategory.Injective.ElementMethods" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">ElementMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Injective.ElementMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.immersion.ImmersionsCategory.Injective.ElementMethods" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
 <dl class="py method">
 <dt class="sig sig-object py" id="pet_salon.immersion.ImmersionsCategory.Injective.ElementMethods.subunion">
@@ -378,7 +373,7 @@ contained within the polytope with the provided <cite>ambient_label</cite>.</p>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="pet_salon.immersion.ImmersionsCategory.Injective.ParentMethods">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ParentMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Injective.ParentMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.immersion.ImmersionsCategory.Injective.ParentMethods" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">ParentMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Injective.ParentMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.immersion.ImmersionsCategory.Injective.ParentMethods" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
 <dl class="py method">
 <dt class="sig sig-object py" id="pet_salon.immersion.ImmersionsCategory.Injective.ParentMethods.is_injective">
@@ -389,7 +384,7 @@ contained within the polytope with the provided <cite>ambient_label</cite>.</p>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="pet_salon.immersion.ImmersionsCategory.Injective.SubcategoryMethods">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SubcategoryMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Injective.SubcategoryMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.immersion.ImmersionsCategory.Injective.SubcategoryMethods" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">SubcategoryMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Injective.SubcategoryMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.immersion.ImmersionsCategory.Injective.SubcategoryMethods" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
 <dl class="py method">
 <dt class="sig sig-object py" id="pet_salon.immersion.ImmersionsCategory.Injective.SubcategoryMethods.description">
@@ -403,7 +398,7 @@ contained within the polytope with the provided <cite>ambient_label</cite>.</p>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="pet_salon.immersion.ImmersionsCategory.ParentMethods">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ParentMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.ParentMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.immersion.ImmersionsCategory.ParentMethods" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">ParentMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.ParentMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.immersion.ImmersionsCategory.ParentMethods" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
 <dl class="py method">
 <dt class="sig sig-object py" id="pet_salon.immersion.ImmersionsCategory.ParentMethods.ambient_union">
@@ -435,11 +430,11 @@ contained within the polytope with the provided <cite>ambient_label</cite>.</p>
 <dt class="sig sig-object py" id="pet_salon.immersion.ImmersionsCategory.ParentMethods.piecewise_affine_maps">
 <span class="sig-name descname"><span class="pre">piecewise_affine_maps</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.ParentMethods.piecewise_affine_maps"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.immersion.ImmersionsCategory.ParentMethods.piecewise_affine_maps" title="Link to this definition"></a></dt>
 <dd><p>EXAMPLES:</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="k">class</span> <span class="nc">Foo</span><span class="p">:</span>
-<span class="o">....</span><span class="p">:</span>     <span class="k">def</span> <span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">x</span><span class="p">):</span>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="k">class</span><span class="w"> </span><span class="nc">Foo</span><span class="p">:</span>
+<span class="o">....</span><span class="p">:</span>     <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">x</span><span class="p">):</span>
 <span class="o">....</span><span class="p">:</span>         <span class="bp">self</span><span class="o">.</span><span class="n">_x</span> <span class="o">=</span> <span class="n">x</span>
 <span class="o">....</span><span class="p">:</span>     <span class="nd">@cached_method</span>
-<span class="o">....</span><span class="p">:</span>     <span class="k">def</span> <span class="nf">f</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="o">....</span><span class="p">:</span>     <span class="k">def</span><span class="w"> </span><span class="nf">f</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
 <span class="o">....</span><span class="p">:</span>         <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">_x</span><span class="o">^</span><span class="mi">2</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">a</span> <span class="o">=</span> <span class="n">Foo</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span>
 <span class="n">sage</span><span class="p">:</span> <span class="nb">print</span><span class="p">(</span><span class="n">a</span><span class="o">.</span><span class="n">f</span><span class="o">.</span><span class="n">cache</span><span class="p">)</span>
@@ -456,11 +451,11 @@ contained within the polytope with the provided <cite>ambient_label</cite>.</p>
 <dt class="sig sig-object py" id="pet_salon.immersion.ImmersionsCategory.ParentMethods.polytope_unions">
 <span class="sig-name descname"><span class="pre">polytope_unions</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.ParentMethods.polytope_unions"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.immersion.ImmersionsCategory.ParentMethods.polytope_unions" title="Link to this definition"></a></dt>
 <dd><p>EXAMPLES:</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="k">class</span> <span class="nc">Foo</span><span class="p">:</span>
-<span class="o">....</span><span class="p">:</span>     <span class="k">def</span> <span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">x</span><span class="p">):</span>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="k">class</span><span class="w"> </span><span class="nc">Foo</span><span class="p">:</span>
+<span class="o">....</span><span class="p">:</span>     <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">x</span><span class="p">):</span>
 <span class="o">....</span><span class="p">:</span>         <span class="bp">self</span><span class="o">.</span><span class="n">_x</span> <span class="o">=</span> <span class="n">x</span>
 <span class="o">....</span><span class="p">:</span>     <span class="nd">@cached_method</span>
-<span class="o">....</span><span class="p">:</span>     <span class="k">def</span> <span class="nf">f</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="o">....</span><span class="p">:</span>     <span class="k">def</span><span class="w"> </span><span class="nf">f</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
 <span class="o">....</span><span class="p">:</span>         <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">_x</span><span class="o">^</span><span class="mi">2</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">a</span> <span class="o">=</span> <span class="n">Foo</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span>
 <span class="n">sage</span><span class="p">:</span> <span class="nb">print</span><span class="p">(</span><span class="n">a</span><span class="o">.</span><span class="n">f</span><span class="o">.</span><span class="n">cache</span><span class="p">)</span>
@@ -490,17 +485,17 @@ contained within the polytope with the provided <cite>ambient_label</cite>.</p>
 <span class="sig-name descname"><span class="pre">with_different_union</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">new_ambient_union</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.ParentMethods.with_different_union"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.immersion.ImmersionsCategory.ParentMethods.with_different_union" title="Link to this definition"></a></dt>
 <dd><p>Constructor for abstract methods.</p>
 <p>EXAMPLES:</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="k">def</span> <span class="nf">f</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
-<span class="o">....</span><span class="p">:</span>     <span class="s2">&quot;doc of f&quot;</span>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="k">def</span><span class="w"> </span><span class="nf">f</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+<span class="o">....</span><span class="p">:</span>     <span class="s2">"doc of f"</span>
 <span class="o">....</span><span class="p">:</span>     <span class="k">return</span> <span class="mi">1</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">x</span> <span class="o">=</span> <span class="n">abstract_method</span><span class="p">(</span><span class="n">f</span><span class="p">);</span> <span class="n">x</span>
 <span class="o">&lt;</span><span class="n">abstract</span> <span class="n">method</span> <span class="n">f</span> <span class="n">at</span> <span class="o">...&gt;</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">x</span><span class="o">.</span><span class="vm">__doc__</span>
-<span class="s1">&#39;doc of f&#39;</span>
+<span class="s1">'doc of f'</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">x</span><span class="o">.</span><span class="vm">__name__</span>
-<span class="s1">&#39;f&#39;</span>
+<span class="s1">'f'</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">x</span><span class="o">.</span><span class="vm">__module__</span>
-<span class="s1">&#39;__main__&#39;</span>
+<span class="s1">'__main__'</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -509,7 +504,7 @@ contained within the polytope with the provided <cite>ambient_label</cite>.</p>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="pet_salon.immersion.ImmersionsCategory.SubcategoryMethods">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SubcategoryMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.SubcategoryMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.immersion.ImmersionsCategory.SubcategoryMethods" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">SubcategoryMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.SubcategoryMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.immersion.ImmersionsCategory.SubcategoryMethods" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
 <dl class="py method">
 <dt class="sig sig-object py" id="pet_salon.immersion.ImmersionsCategory.SubcategoryMethods.Injective">
@@ -517,7 +512,7 @@ contained within the polytope with the provided <cite>ambient_label</cite>.</p>
 <dd><p>Return this category with ‘Injective’ added to the axioms.</p>
 <p>An immersion is injective if it is one-to-one when restricted to the interior of the polytopes.</p>
 <p>EXAMPLES:</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span> <span class="nn">pet_salon.immersion</span> <span class="kn">import</span> <span class="n">ImmersionsCategory</span>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">pet_salon.immersion</span><span class="w"> </span><span class="kn">import</span> <span class="n">ImmersionsCategory</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">ImmersionsCategory</span><span class="p">()</span><span class="o">.</span><span class="n">Injective</span><span class="p">()</span>
 <span class="n">Category</span> <span class="n">of</span> <span class="n">embeddings</span> <span class="n">into</span> <span class="n">a</span> <span class="n">polytope</span> <span class="n">union</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">ImmersionsCategory</span><span class="p">()</span><span class="o">.</span><span class="n">Surjective</span><span class="p">()</span><span class="o">.</span><span class="n">Injective</span><span class="p">()</span>
@@ -532,7 +527,7 @@ contained within the polytope with the provided <cite>ambient_label</cite>.</p>
 <dd><p>Return this category with ‘Surjective’ added to the axioms.</p>
 <p>An immersion is injective if it maps onto the ambient polytope union.</p>
 <p>EXAMPLES:</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span> <span class="nn">pet_salon.immersion</span> <span class="kn">import</span> <span class="n">ImmersionsCategory</span>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">pet_salon.immersion</span><span class="w"> </span><span class="kn">import</span> <span class="n">ImmersionsCategory</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">ImmersionsCategory</span><span class="p">()</span><span class="o">.</span><span class="n">Surjective</span><span class="p">()</span>
 <span class="n">Category</span> <span class="n">of</span> <span class="n">surjective</span> <span class="n">immersions</span> <span class="n">into</span> <span class="n">a</span> <span class="n">polytope</span> <span class="n">union</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">ImmersionsCategory</span><span class="p">()</span><span class="o">.</span><span class="n">Injective</span><span class="p">()</span><span class="o">.</span><span class="n">Surjective</span><span class="p">()</span>
@@ -551,22 +546,22 @@ contained within the polytope with the provided <cite>ambient_label</cite>.</p>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="pet_salon.immersion.ImmersionsCategory.Surjective">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">Surjective</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">options</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Surjective"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.immersion.ImmersionsCategory.Surjective" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">Surjective</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">options</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Surjective"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.immersion.ImmersionsCategory.Surjective" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">CategoryWithAxiom</span></code></p>
 <dl class="py class">
 <dt class="sig sig-object py" id="pet_salon.immersion.ImmersionsCategory.Surjective.ElementMethods">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ElementMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Surjective.ElementMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.immersion.ImmersionsCategory.Surjective.ElementMethods" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">ElementMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Surjective.ElementMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.immersion.ImmersionsCategory.Surjective.ElementMethods" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
 </dd></dl>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="pet_salon.immersion.ImmersionsCategory.Surjective.Injective">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">Injective</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">options</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Surjective.Injective"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.immersion.ImmersionsCategory.Surjective.Injective" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">Injective</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">options</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Surjective.Injective"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.immersion.ImmersionsCategory.Surjective.Injective" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">CategoryWithAxiom</span></code></p>
 <p>This is the category of surjective embeddings into a polytope union</p>
 <dl class="py class">
 <dt class="sig sig-object py" id="pet_salon.immersion.ImmersionsCategory.Surjective.Injective.ElementMethods">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ElementMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Surjective.Injective.ElementMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.immersion.ImmersionsCategory.Surjective.Injective.ElementMethods" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">ElementMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Surjective.Injective.ElementMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.immersion.ImmersionsCategory.Surjective.Injective.ElementMethods" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
 <dl class="py method">
 <dt class="sig sig-object py" id="pet_salon.immersion.ImmersionsCategory.Surjective.Injective.ElementMethods.is_relabeling">
@@ -574,11 +569,11 @@ contained within the polytope with the provided <cite>ambient_label</cite>.</p>
 <dd><p>Return <cite>True</cite> if the surjective embedding is a relabeling. This means that each subunion is a singleton.</p>
 <p>A relabeling can be converted to a partition.</p>
 <p>EXAMPLES:</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span> <span class="nn">pet_salon</span> <span class="kn">import</span> <span class="n">rectangle</span><span class="p">,</span> <span class="n">PolytopeUnions</span><span class="p">,</span> <span class="n">Partitions</span>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">pet_salon</span><span class="w"> </span><span class="kn">import</span> <span class="n">rectangle</span><span class="p">,</span> <span class="n">PolytopeUnions</span><span class="p">,</span> <span class="n">Partitions</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">PU</span> <span class="o">=</span> <span class="n">PolytopeUnions</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="n">QQ</span><span class="p">)</span>
-<span class="n">sage</span><span class="p">:</span> <span class="n">U</span> <span class="o">=</span> <span class="n">PU</span><span class="p">({</span><span class="mi">0</span><span class="p">:</span> <span class="n">rectangle</span><span class="p">(</span><span class="n">QQ</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="mi">1</span><span class="p">:</span> <span class="n">rectangle</span><span class="p">(</span><span class="n">QQ</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">)},</span> <span class="n">name</span><span class="o">=</span><span class="s1">&#39;U&#39;</span><span class="p">)</span>
-<span class="n">sage</span><span class="p">:</span> <span class="n">V</span> <span class="o">=</span> <span class="n">PU</span><span class="p">({</span><span class="s1">&#39;a&#39;</span><span class="p">:</span> <span class="n">rectangle</span><span class="p">(</span><span class="n">QQ</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="s1">&#39;b&#39;</span><span class="p">:</span> <span class="n">rectangle</span><span class="p">(</span><span class="n">QQ</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">)})</span>
-<span class="n">sage</span><span class="p">:</span> <span class="n">emb</span> <span class="o">=</span> <span class="n">U</span><span class="o">.</span><span class="n">relabel</span><span class="p">({</span><span class="mi">0</span><span class="p">:</span><span class="s1">&#39;a&#39;</span><span class="p">,</span> <span class="mi">1</span><span class="p">:</span><span class="s1">&#39;b&#39;</span><span class="p">},</span> <span class="n">mapping</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">U</span> <span class="o">=</span> <span class="n">PU</span><span class="p">({</span><span class="mi">0</span><span class="p">:</span> <span class="n">rectangle</span><span class="p">(</span><span class="n">QQ</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="mi">1</span><span class="p">:</span> <span class="n">rectangle</span><span class="p">(</span><span class="n">QQ</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">)},</span> <span class="n">name</span><span class="o">=</span><span class="s1">'U'</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">V</span> <span class="o">=</span> <span class="n">PU</span><span class="p">({</span><span class="s1">'a'</span><span class="p">:</span> <span class="n">rectangle</span><span class="p">(</span><span class="n">QQ</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="s1">'b'</span><span class="p">:</span> <span class="n">rectangle</span><span class="p">(</span><span class="n">QQ</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">)})</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">emb</span> <span class="o">=</span> <span class="n">U</span><span class="o">.</span><span class="n">relabel</span><span class="p">({</span><span class="mi">0</span><span class="p">:</span><span class="s1">'a'</span><span class="p">,</span> <span class="mi">1</span><span class="p">:</span><span class="s1">'b'</span><span class="p">},</span> <span class="n">mapping</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">emb</span><span class="o">.</span><span class="n">codomain</span><span class="p">()</span> <span class="o">==</span> <span class="n">V</span>
 <span class="kc">True</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">emb</span><span class="o">.</span><span class="n">is_relabeling</span><span class="p">()</span>
@@ -589,7 +584,7 @@ contained within the polytope with the provided <cite>ambient_label</cite>.</p>
 <span class="n">sage</span><span class="p">:</span> <span class="n">part</span><span class="o">.</span><span class="n">codomain</span><span class="p">()</span><span class="o">==</span><span class="n">V</span>
 <span class="kc">True</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">part</span><span class="o">.</span><span class="n">subunion_labels</span><span class="p">()</span>
-<span class="p">{</span><span class="mi">0</span><span class="p">:</span> <span class="p">[</span><span class="s1">&#39;a&#39;</span><span class="p">],</span> <span class="mi">1</span><span class="p">:</span> <span class="p">[</span><span class="s1">&#39;b&#39;</span><span class="p">]}</span>
+<span class="p">{</span><span class="mi">0</span><span class="p">:</span> <span class="p">[</span><span class="s1">'a'</span><span class="p">],</span> <span class="mi">1</span><span class="p">:</span> <span class="p">[</span><span class="s1">'b'</span><span class="p">]}</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -598,7 +593,7 @@ contained within the polytope with the provided <cite>ambient_label</cite>.</p>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="pet_salon.immersion.ImmersionsCategory.Surjective.Injective.ParentMethods">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ParentMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Surjective.Injective.ParentMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.immersion.ImmersionsCategory.Surjective.Injective.ParentMethods" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">ParentMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Surjective.Injective.ParentMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.immersion.ImmersionsCategory.Surjective.Injective.ParentMethods" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
 <dl class="py method">
 <dt class="sig sig-object py" id="pet_salon.immersion.ImmersionsCategory.Surjective.Injective.ParentMethods.partitions">
@@ -609,7 +604,7 @@ contained within the polytope with the provided <cite>ambient_label</cite>.</p>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="pet_salon.immersion.ImmersionsCategory.Surjective.Injective.SubcategoryMethods">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SubcategoryMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Surjective.Injective.SubcategoryMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.immersion.ImmersionsCategory.Surjective.Injective.SubcategoryMethods" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">SubcategoryMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Surjective.Injective.SubcategoryMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.immersion.ImmersionsCategory.Surjective.Injective.SubcategoryMethods" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
 <dl class="py method">
 <dt class="sig sig-object py" id="pet_salon.immersion.ImmersionsCategory.Surjective.Injective.SubcategoryMethods.description">
@@ -623,7 +618,7 @@ contained within the polytope with the provided <cite>ambient_label</cite>.</p>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="pet_salon.immersion.ImmersionsCategory.Surjective.ParentMethods">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ParentMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Surjective.ParentMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.immersion.ImmersionsCategory.Surjective.ParentMethods" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">ParentMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Surjective.ParentMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.immersion.ImmersionsCategory.Surjective.ParentMethods" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
 <dl class="py method">
 <dt class="sig sig-object py" id="pet_salon.immersion.ImmersionsCategory.Surjective.ParentMethods.is_surjective">
@@ -634,7 +629,7 @@ contained within the polytope with the provided <cite>ambient_label</cite>.</p>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="pet_salon.immersion.ImmersionsCategory.Surjective.SubcategoryMethods">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SubcategoryMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Surjective.SubcategoryMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.immersion.ImmersionsCategory.Surjective.SubcategoryMethods" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">SubcategoryMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Surjective.SubcategoryMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.immersion.ImmersionsCategory.Surjective.SubcategoryMethods" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
 <dl class="py method">
 <dt class="sig sig-object py" id="pet_salon.immersion.ImmersionsCategory.Surjective.SubcategoryMethods.description">
@@ -651,7 +646,7 @@ contained within the polytope with the provided <cite>ambient_label</cite>.</p>
 <span class="sig-name descname"><span class="pre">super_categories</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.super_categories"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.immersion.ImmersionsCategory.super_categories" title="Link to this definition"></a></dt>
 <dd><p>Return the categories subdivisions automatically belong to.</p>
 <p>EXAMPLES:</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span> <span class="nn">pet_salon.immersion</span> <span class="kn">import</span> <span class="n">ImmersionsCategory</span>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">pet_salon.immersion</span><span class="w"> </span><span class="kn">import</span> <span class="n">ImmersionsCategory</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">C</span> <span class="o">=</span> <span class="n">ImmersionsCategory</span><span class="p">()</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">C</span><span class="o">.</span><span class="n">super_categories</span><span class="p">()</span>
 <span class="p">[</span><span class="n">Category</span> <span class="n">of</span> <span class="n">sets</span><span class="p">]</span>
@@ -663,7 +658,7 @@ contained within the polytope with the provided <cite>ambient_label</cite>.</p>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="id0">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">ImmersionsCategory.</span></span><span class="sig-name descname"><span class="pre">ElementMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.ElementMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id0" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">ImmersionsCategory.</span></span><span class="sig-name descname"><span class="pre">ElementMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.ElementMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id0" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
 <dl class="py method">
 <dt class="sig sig-object py" id="id3">
@@ -698,8 +693,8 @@ the respective <a href="#id7"><span class="problematic" id="id8">`</span></a>Pol
 <p>If <cite>all</cite> is set to <cite>True</cite> we return an iterator over all preimages.</p>
 <p>This method just passes the call to <cite>find</cite> from the appropriate domain.</p>
 <p>EXAMPLES:</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span> <span class="nn">pet_salon.immersion</span> <span class="kn">import</span> <span class="n">Embeddings</span>
-<span class="n">sage</span><span class="p">:</span> <span class="kn">from</span> <span class="nn">pet_salon</span> <span class="kn">import</span> <span class="n">PolytopeUnions</span><span class="p">,</span> <span class="n">rectangle</span>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">pet_salon.immersion</span><span class="w"> </span><span class="kn">import</span> <span class="n">Embeddings</span>
+<span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">pet_salon</span><span class="w"> </span><span class="kn">import</span> <span class="n">PolytopeUnions</span><span class="p">,</span> <span class="n">rectangle</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">U</span> <span class="o">=</span> <span class="n">PolytopeUnions</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="n">QQ</span><span class="p">)</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">union</span> <span class="o">=</span> <span class="n">U</span><span class="p">({</span><span class="mi">0</span><span class="p">:</span> <span class="n">rectangle</span><span class="p">(</span><span class="n">QQ</span><span class="p">,</span><span class="mi">0</span><span class="p">,</span><span class="mi">1</span><span class="p">,</span><span class="mi">0</span><span class="p">,</span><span class="mi">1</span><span class="p">)})</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">E</span> <span class="o">=</span> <span class="n">Embeddings</span><span class="p">(</span><span class="n">union</span><span class="p">)</span>
@@ -728,7 +723,7 @@ the respective <a href="#id7"><span class="problematic" id="id8">`</span></a>Pol
 <p>You may set <cite>surjective</cite> to <cite>True</cite> to declare that the restriction is surjective. This is currently not checked.</p>
 <p>Currently, only restricting the domain labels is implemented.</p>
 <p>EXAMPLES:</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span> <span class="nn">pet_salon.pam_examples</span> <span class="kn">import</span> <span class="n">integer_multiplication</span>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">pet_salon.pam_examples</span><span class="w"> </span><span class="kn">import</span> <span class="n">integer_multiplication</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">se</span> <span class="o">=</span>  <span class="o">~</span><span class="n">integer_multiplication</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="n">QQ</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span><span class="o">.</span><span class="n">partition</span><span class="p">()</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">se</span>
 <span class="n">Surjective</span> <span class="n">embedding</span> <span class="n">of</span> <span class="mi">4</span> <span class="n">small</span> <span class="mi">2</span><span class="o">-</span><span class="n">cubes</span> <span class="n">into</span> <span class="mi">2</span><span class="o">-</span><span class="n">cube</span>
@@ -764,11 +759,11 @@ included in the mapping.</p>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="id13">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">ImmersionsCategory.</span></span><span class="sig-name descname"><span class="pre">Injective</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">options</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Injective"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id13" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">ImmersionsCategory.</span></span><span class="sig-name descname"><span class="pre">Injective</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">options</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Injective"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id13" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">CategoryWithAxiom</span></code></p>
 <dl class="py class">
 <dt class="sig sig-object py" id="id14">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ElementMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Injective.ElementMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id14" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">ElementMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Injective.ElementMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id14" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
 <dl class="py method">
 <dt class="sig sig-object py" id="id15">
@@ -781,7 +776,7 @@ contained within the polytope with the provided <cite>ambient_label</cite>.</p>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="id16">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ParentMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Injective.ParentMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id16" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">ParentMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Injective.ParentMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id16" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
 <dl class="py method">
 <dt class="sig sig-object py" id="id17">
@@ -792,7 +787,7 @@ contained within the polytope with the provided <cite>ambient_label</cite>.</p>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="id18">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SubcategoryMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Injective.SubcategoryMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id18" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">SubcategoryMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Injective.SubcategoryMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id18" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
 <dl class="py method">
 <dt class="sig sig-object py" id="id19">
@@ -806,7 +801,7 @@ contained within the polytope with the provided <cite>ambient_label</cite>.</p>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="id20">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">ImmersionsCategory.Injective.</span></span><span class="sig-name descname"><span class="pre">ElementMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Injective.ElementMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id20" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">ImmersionsCategory.Injective.</span></span><span class="sig-name descname"><span class="pre">ElementMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Injective.ElementMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id20" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
 <dl class="py method">
 <dt class="sig sig-object py" id="id21">
@@ -819,7 +814,7 @@ contained within the polytope with the provided <cite>ambient_label</cite>.</p>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="id22">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">ImmersionsCategory.Injective.</span></span><span class="sig-name descname"><span class="pre">ParentMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Injective.ParentMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id22" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">ImmersionsCategory.Injective.</span></span><span class="sig-name descname"><span class="pre">ParentMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Injective.ParentMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id22" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
 <dl class="py method">
 <dt class="sig sig-object py" id="id23">
@@ -830,7 +825,7 @@ contained within the polytope with the provided <cite>ambient_label</cite>.</p>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="id24">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">ImmersionsCategory.Injective.</span></span><span class="sig-name descname"><span class="pre">SubcategoryMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Injective.SubcategoryMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id24" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">ImmersionsCategory.Injective.</span></span><span class="sig-name descname"><span class="pre">SubcategoryMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Injective.SubcategoryMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id24" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
 <dl class="py method">
 <dt class="sig sig-object py" id="id25">
@@ -842,7 +837,7 @@ contained within the polytope with the provided <cite>ambient_label</cite>.</p>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="id26">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">ImmersionsCategory.</span></span><span class="sig-name descname"><span class="pre">ParentMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.ParentMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id26" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">ImmersionsCategory.</span></span><span class="sig-name descname"><span class="pre">ParentMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.ParentMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id26" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
 <dl class="py method">
 <dt class="sig sig-object py" id="id27">
@@ -874,11 +869,11 @@ contained within the polytope with the provided <cite>ambient_label</cite>.</p>
 <dt class="sig sig-object py" id="id32">
 <span class="sig-name descname"><span class="pre">piecewise_affine_maps</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.ParentMethods.piecewise_affine_maps"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id32" title="Link to this definition"></a></dt>
 <dd><p>EXAMPLES:</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="k">class</span> <span class="nc">Foo</span><span class="p">:</span>
-<span class="o">....</span><span class="p">:</span>     <span class="k">def</span> <span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">x</span><span class="p">):</span>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="k">class</span><span class="w"> </span><span class="nc">Foo</span><span class="p">:</span>
+<span class="o">....</span><span class="p">:</span>     <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">x</span><span class="p">):</span>
 <span class="o">....</span><span class="p">:</span>         <span class="bp">self</span><span class="o">.</span><span class="n">_x</span> <span class="o">=</span> <span class="n">x</span>
 <span class="o">....</span><span class="p">:</span>     <span class="nd">@cached_method</span>
-<span class="o">....</span><span class="p">:</span>     <span class="k">def</span> <span class="nf">f</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="o">....</span><span class="p">:</span>     <span class="k">def</span><span class="w"> </span><span class="nf">f</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
 <span class="o">....</span><span class="p">:</span>         <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">_x</span><span class="o">^</span><span class="mi">2</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">a</span> <span class="o">=</span> <span class="n">Foo</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span>
 <span class="n">sage</span><span class="p">:</span> <span class="nb">print</span><span class="p">(</span><span class="n">a</span><span class="o">.</span><span class="n">f</span><span class="o">.</span><span class="n">cache</span><span class="p">)</span>
@@ -895,11 +890,11 @@ contained within the polytope with the provided <cite>ambient_label</cite>.</p>
 <dt class="sig sig-object py" id="id33">
 <span class="sig-name descname"><span class="pre">polytope_unions</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.ParentMethods.polytope_unions"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id33" title="Link to this definition"></a></dt>
 <dd><p>EXAMPLES:</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="k">class</span> <span class="nc">Foo</span><span class="p">:</span>
-<span class="o">....</span><span class="p">:</span>     <span class="k">def</span> <span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">x</span><span class="p">):</span>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="k">class</span><span class="w"> </span><span class="nc">Foo</span><span class="p">:</span>
+<span class="o">....</span><span class="p">:</span>     <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">x</span><span class="p">):</span>
 <span class="o">....</span><span class="p">:</span>         <span class="bp">self</span><span class="o">.</span><span class="n">_x</span> <span class="o">=</span> <span class="n">x</span>
 <span class="o">....</span><span class="p">:</span>     <span class="nd">@cached_method</span>
-<span class="o">....</span><span class="p">:</span>     <span class="k">def</span> <span class="nf">f</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="o">....</span><span class="p">:</span>     <span class="k">def</span><span class="w"> </span><span class="nf">f</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
 <span class="o">....</span><span class="p">:</span>         <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">_x</span><span class="o">^</span><span class="mi">2</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">a</span> <span class="o">=</span> <span class="n">Foo</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span>
 <span class="n">sage</span><span class="p">:</span> <span class="nb">print</span><span class="p">(</span><span class="n">a</span><span class="o">.</span><span class="n">f</span><span class="o">.</span><span class="n">cache</span><span class="p">)</span>
@@ -929,17 +924,17 @@ contained within the polytope with the provided <cite>ambient_label</cite>.</p>
 <span class="sig-name descname"><span class="pre">with_different_union</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">new_ambient_union</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.ParentMethods.with_different_union"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id36" title="Link to this definition"></a></dt>
 <dd><p>Constructor for abstract methods.</p>
 <p>EXAMPLES:</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="k">def</span> <span class="nf">f</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
-<span class="o">....</span><span class="p">:</span>     <span class="s2">&quot;doc of f&quot;</span>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="k">def</span><span class="w"> </span><span class="nf">f</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+<span class="o">....</span><span class="p">:</span>     <span class="s2">"doc of f"</span>
 <span class="o">....</span><span class="p">:</span>     <span class="k">return</span> <span class="mi">1</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">x</span> <span class="o">=</span> <span class="n">abstract_method</span><span class="p">(</span><span class="n">f</span><span class="p">);</span> <span class="n">x</span>
 <span class="o">&lt;</span><span class="n">abstract</span> <span class="n">method</span> <span class="n">f</span> <span class="n">at</span> <span class="o">...&gt;</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">x</span><span class="o">.</span><span class="vm">__doc__</span>
-<span class="s1">&#39;doc of f&#39;</span>
+<span class="s1">'doc of f'</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">x</span><span class="o">.</span><span class="vm">__name__</span>
-<span class="s1">&#39;f&#39;</span>
+<span class="s1">'f'</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">x</span><span class="o">.</span><span class="vm">__module__</span>
-<span class="s1">&#39;__main__&#39;</span>
+<span class="s1">'__main__'</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -948,7 +943,7 @@ contained within the polytope with the provided <cite>ambient_label</cite>.</p>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="id37">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">ImmersionsCategory.</span></span><span class="sig-name descname"><span class="pre">SubcategoryMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.SubcategoryMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id37" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">ImmersionsCategory.</span></span><span class="sig-name descname"><span class="pre">SubcategoryMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.SubcategoryMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id37" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
 <dl class="py method">
 <dt class="sig sig-object py" id="id38">
@@ -956,7 +951,7 @@ contained within the polytope with the provided <cite>ambient_label</cite>.</p>
 <dd><p>Return this category with ‘Injective’ added to the axioms.</p>
 <p>An immersion is injective if it is one-to-one when restricted to the interior of the polytopes.</p>
 <p>EXAMPLES:</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span> <span class="nn">pet_salon.immersion</span> <span class="kn">import</span> <span class="n">ImmersionsCategory</span>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">pet_salon.immersion</span><span class="w"> </span><span class="kn">import</span> <span class="n">ImmersionsCategory</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">ImmersionsCategory</span><span class="p">()</span><span class="o">.</span><span class="n">Injective</span><span class="p">()</span>
 <span class="n">Category</span> <span class="n">of</span> <span class="n">embeddings</span> <span class="n">into</span> <span class="n">a</span> <span class="n">polytope</span> <span class="n">union</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">ImmersionsCategory</span><span class="p">()</span><span class="o">.</span><span class="n">Surjective</span><span class="p">()</span><span class="o">.</span><span class="n">Injective</span><span class="p">()</span>
@@ -971,7 +966,7 @@ contained within the polytope with the provided <cite>ambient_label</cite>.</p>
 <dd><p>Return this category with ‘Surjective’ added to the axioms.</p>
 <p>An immersion is injective if it maps onto the ambient polytope union.</p>
 <p>EXAMPLES:</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span> <span class="nn">pet_salon.immersion</span> <span class="kn">import</span> <span class="n">ImmersionsCategory</span>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">pet_salon.immersion</span><span class="w"> </span><span class="kn">import</span> <span class="n">ImmersionsCategory</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">ImmersionsCategory</span><span class="p">()</span><span class="o">.</span><span class="n">Surjective</span><span class="p">()</span>
 <span class="n">Category</span> <span class="n">of</span> <span class="n">surjective</span> <span class="n">immersions</span> <span class="n">into</span> <span class="n">a</span> <span class="n">polytope</span> <span class="n">union</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">ImmersionsCategory</span><span class="p">()</span><span class="o">.</span><span class="n">Injective</span><span class="p">()</span><span class="o">.</span><span class="n">Surjective</span><span class="p">()</span>
@@ -990,22 +985,22 @@ contained within the polytope with the provided <cite>ambient_label</cite>.</p>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="id41">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">ImmersionsCategory.</span></span><span class="sig-name descname"><span class="pre">Surjective</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">options</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Surjective"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id41" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">ImmersionsCategory.</span></span><span class="sig-name descname"><span class="pre">Surjective</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">options</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Surjective"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id41" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">CategoryWithAxiom</span></code></p>
 <dl class="py class">
 <dt class="sig sig-object py" id="id42">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ElementMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Surjective.ElementMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id42" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">ElementMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Surjective.ElementMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id42" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
 </dd></dl>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="id43">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">Injective</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">options</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Surjective.Injective"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id43" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">Injective</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">options</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Surjective.Injective"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id43" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">CategoryWithAxiom</span></code></p>
 <p>This is the category of surjective embeddings into a polytope union</p>
 <dl class="py class">
 <dt class="sig sig-object py" id="id44">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ElementMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Surjective.Injective.ElementMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id44" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">ElementMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Surjective.Injective.ElementMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id44" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
 <dl class="py method">
 <dt class="sig sig-object py" id="id45">
@@ -1013,11 +1008,11 @@ contained within the polytope with the provided <cite>ambient_label</cite>.</p>
 <dd><p>Return <cite>True</cite> if the surjective embedding is a relabeling. This means that each subunion is a singleton.</p>
 <p>A relabeling can be converted to a partition.</p>
 <p>EXAMPLES:</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span> <span class="nn">pet_salon</span> <span class="kn">import</span> <span class="n">rectangle</span><span class="p">,</span> <span class="n">PolytopeUnions</span><span class="p">,</span> <span class="n">Partitions</span>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">pet_salon</span><span class="w"> </span><span class="kn">import</span> <span class="n">rectangle</span><span class="p">,</span> <span class="n">PolytopeUnions</span><span class="p">,</span> <span class="n">Partitions</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">PU</span> <span class="o">=</span> <span class="n">PolytopeUnions</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="n">QQ</span><span class="p">)</span>
-<span class="n">sage</span><span class="p">:</span> <span class="n">U</span> <span class="o">=</span> <span class="n">PU</span><span class="p">({</span><span class="mi">0</span><span class="p">:</span> <span class="n">rectangle</span><span class="p">(</span><span class="n">QQ</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="mi">1</span><span class="p">:</span> <span class="n">rectangle</span><span class="p">(</span><span class="n">QQ</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">)},</span> <span class="n">name</span><span class="o">=</span><span class="s1">&#39;U&#39;</span><span class="p">)</span>
-<span class="n">sage</span><span class="p">:</span> <span class="n">V</span> <span class="o">=</span> <span class="n">PU</span><span class="p">({</span><span class="s1">&#39;a&#39;</span><span class="p">:</span> <span class="n">rectangle</span><span class="p">(</span><span class="n">QQ</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="s1">&#39;b&#39;</span><span class="p">:</span> <span class="n">rectangle</span><span class="p">(</span><span class="n">QQ</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">)})</span>
-<span class="n">sage</span><span class="p">:</span> <span class="n">emb</span> <span class="o">=</span> <span class="n">U</span><span class="o">.</span><span class="n">relabel</span><span class="p">({</span><span class="mi">0</span><span class="p">:</span><span class="s1">&#39;a&#39;</span><span class="p">,</span> <span class="mi">1</span><span class="p">:</span><span class="s1">&#39;b&#39;</span><span class="p">},</span> <span class="n">mapping</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">U</span> <span class="o">=</span> <span class="n">PU</span><span class="p">({</span><span class="mi">0</span><span class="p">:</span> <span class="n">rectangle</span><span class="p">(</span><span class="n">QQ</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="mi">1</span><span class="p">:</span> <span class="n">rectangle</span><span class="p">(</span><span class="n">QQ</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">)},</span> <span class="n">name</span><span class="o">=</span><span class="s1">'U'</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">V</span> <span class="o">=</span> <span class="n">PU</span><span class="p">({</span><span class="s1">'a'</span><span class="p">:</span> <span class="n">rectangle</span><span class="p">(</span><span class="n">QQ</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="s1">'b'</span><span class="p">:</span> <span class="n">rectangle</span><span class="p">(</span><span class="n">QQ</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">)})</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">emb</span> <span class="o">=</span> <span class="n">U</span><span class="o">.</span><span class="n">relabel</span><span class="p">({</span><span class="mi">0</span><span class="p">:</span><span class="s1">'a'</span><span class="p">,</span> <span class="mi">1</span><span class="p">:</span><span class="s1">'b'</span><span class="p">},</span> <span class="n">mapping</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">emb</span><span class="o">.</span><span class="n">codomain</span><span class="p">()</span> <span class="o">==</span> <span class="n">V</span>
 <span class="kc">True</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">emb</span><span class="o">.</span><span class="n">is_relabeling</span><span class="p">()</span>
@@ -1028,7 +1023,7 @@ contained within the polytope with the provided <cite>ambient_label</cite>.</p>
 <span class="n">sage</span><span class="p">:</span> <span class="n">part</span><span class="o">.</span><span class="n">codomain</span><span class="p">()</span><span class="o">==</span><span class="n">V</span>
 <span class="kc">True</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">part</span><span class="o">.</span><span class="n">subunion_labels</span><span class="p">()</span>
-<span class="p">{</span><span class="mi">0</span><span class="p">:</span> <span class="p">[</span><span class="s1">&#39;a&#39;</span><span class="p">],</span> <span class="mi">1</span><span class="p">:</span> <span class="p">[</span><span class="s1">&#39;b&#39;</span><span class="p">]}</span>
+<span class="p">{</span><span class="mi">0</span><span class="p">:</span> <span class="p">[</span><span class="s1">'a'</span><span class="p">],</span> <span class="mi">1</span><span class="p">:</span> <span class="p">[</span><span class="s1">'b'</span><span class="p">]}</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -1037,7 +1032,7 @@ contained within the polytope with the provided <cite>ambient_label</cite>.</p>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="id46">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ParentMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Surjective.Injective.ParentMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id46" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">ParentMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Surjective.Injective.ParentMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id46" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
 <dl class="py method">
 <dt class="sig sig-object py" id="id47">
@@ -1048,7 +1043,7 @@ contained within the polytope with the provided <cite>ambient_label</cite>.</p>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="id48">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SubcategoryMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Surjective.Injective.SubcategoryMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id48" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">SubcategoryMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Surjective.Injective.SubcategoryMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id48" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
 <dl class="py method">
 <dt class="sig sig-object py" id="id49">
@@ -1062,7 +1057,7 @@ contained within the polytope with the provided <cite>ambient_label</cite>.</p>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="id50">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ParentMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Surjective.ParentMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id50" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">ParentMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Surjective.ParentMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id50" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
 <dl class="py method">
 <dt class="sig sig-object py" id="id51">
@@ -1073,7 +1068,7 @@ contained within the polytope with the provided <cite>ambient_label</cite>.</p>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="id52">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SubcategoryMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Surjective.SubcategoryMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id52" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">SubcategoryMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Surjective.SubcategoryMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id52" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
 <dl class="py method">
 <dt class="sig sig-object py" id="id53">
@@ -1087,18 +1082,18 @@ contained within the polytope with the provided <cite>ambient_label</cite>.</p>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="id54">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">ImmersionsCategory.Surjective.</span></span><span class="sig-name descname"><span class="pre">ElementMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Surjective.ElementMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id54" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">ImmersionsCategory.Surjective.</span></span><span class="sig-name descname"><span class="pre">ElementMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Surjective.ElementMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id54" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
 </dd></dl>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="id55">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">ImmersionsCategory.Surjective.</span></span><span class="sig-name descname"><span class="pre">Injective</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">options</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Surjective.Injective"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id55" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">ImmersionsCategory.Surjective.</span></span><span class="sig-name descname"><span class="pre">Injective</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">options</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Surjective.Injective"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id55" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">CategoryWithAxiom</span></code></p>
 <p>This is the category of surjective embeddings into a polytope union</p>
 <dl class="py class">
 <dt class="sig sig-object py" id="id56">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ElementMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Surjective.Injective.ElementMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id56" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">ElementMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Surjective.Injective.ElementMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id56" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
 <dl class="py method">
 <dt class="sig sig-object py" id="id57">
@@ -1106,11 +1101,11 @@ contained within the polytope with the provided <cite>ambient_label</cite>.</p>
 <dd><p>Return <cite>True</cite> if the surjective embedding is a relabeling. This means that each subunion is a singleton.</p>
 <p>A relabeling can be converted to a partition.</p>
 <p>EXAMPLES:</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span> <span class="nn">pet_salon</span> <span class="kn">import</span> <span class="n">rectangle</span><span class="p">,</span> <span class="n">PolytopeUnions</span><span class="p">,</span> <span class="n">Partitions</span>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">pet_salon</span><span class="w"> </span><span class="kn">import</span> <span class="n">rectangle</span><span class="p">,</span> <span class="n">PolytopeUnions</span><span class="p">,</span> <span class="n">Partitions</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">PU</span> <span class="o">=</span> <span class="n">PolytopeUnions</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="n">QQ</span><span class="p">)</span>
-<span class="n">sage</span><span class="p">:</span> <span class="n">U</span> <span class="o">=</span> <span class="n">PU</span><span class="p">({</span><span class="mi">0</span><span class="p">:</span> <span class="n">rectangle</span><span class="p">(</span><span class="n">QQ</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="mi">1</span><span class="p">:</span> <span class="n">rectangle</span><span class="p">(</span><span class="n">QQ</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">)},</span> <span class="n">name</span><span class="o">=</span><span class="s1">&#39;U&#39;</span><span class="p">)</span>
-<span class="n">sage</span><span class="p">:</span> <span class="n">V</span> <span class="o">=</span> <span class="n">PU</span><span class="p">({</span><span class="s1">&#39;a&#39;</span><span class="p">:</span> <span class="n">rectangle</span><span class="p">(</span><span class="n">QQ</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="s1">&#39;b&#39;</span><span class="p">:</span> <span class="n">rectangle</span><span class="p">(</span><span class="n">QQ</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">)})</span>
-<span class="n">sage</span><span class="p">:</span> <span class="n">emb</span> <span class="o">=</span> <span class="n">U</span><span class="o">.</span><span class="n">relabel</span><span class="p">({</span><span class="mi">0</span><span class="p">:</span><span class="s1">&#39;a&#39;</span><span class="p">,</span> <span class="mi">1</span><span class="p">:</span><span class="s1">&#39;b&#39;</span><span class="p">},</span> <span class="n">mapping</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">U</span> <span class="o">=</span> <span class="n">PU</span><span class="p">({</span><span class="mi">0</span><span class="p">:</span> <span class="n">rectangle</span><span class="p">(</span><span class="n">QQ</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="mi">1</span><span class="p">:</span> <span class="n">rectangle</span><span class="p">(</span><span class="n">QQ</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">)},</span> <span class="n">name</span><span class="o">=</span><span class="s1">'U'</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">V</span> <span class="o">=</span> <span class="n">PU</span><span class="p">({</span><span class="s1">'a'</span><span class="p">:</span> <span class="n">rectangle</span><span class="p">(</span><span class="n">QQ</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="s1">'b'</span><span class="p">:</span> <span class="n">rectangle</span><span class="p">(</span><span class="n">QQ</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">)})</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">emb</span> <span class="o">=</span> <span class="n">U</span><span class="o">.</span><span class="n">relabel</span><span class="p">({</span><span class="mi">0</span><span class="p">:</span><span class="s1">'a'</span><span class="p">,</span> <span class="mi">1</span><span class="p">:</span><span class="s1">'b'</span><span class="p">},</span> <span class="n">mapping</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">emb</span><span class="o">.</span><span class="n">codomain</span><span class="p">()</span> <span class="o">==</span> <span class="n">V</span>
 <span class="kc">True</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">emb</span><span class="o">.</span><span class="n">is_relabeling</span><span class="p">()</span>
@@ -1121,7 +1116,7 @@ contained within the polytope with the provided <cite>ambient_label</cite>.</p>
 <span class="n">sage</span><span class="p">:</span> <span class="n">part</span><span class="o">.</span><span class="n">codomain</span><span class="p">()</span><span class="o">==</span><span class="n">V</span>
 <span class="kc">True</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">part</span><span class="o">.</span><span class="n">subunion_labels</span><span class="p">()</span>
-<span class="p">{</span><span class="mi">0</span><span class="p">:</span> <span class="p">[</span><span class="s1">&#39;a&#39;</span><span class="p">],</span> <span class="mi">1</span><span class="p">:</span> <span class="p">[</span><span class="s1">&#39;b&#39;</span><span class="p">]}</span>
+<span class="p">{</span><span class="mi">0</span><span class="p">:</span> <span class="p">[</span><span class="s1">'a'</span><span class="p">],</span> <span class="mi">1</span><span class="p">:</span> <span class="p">[</span><span class="s1">'b'</span><span class="p">]}</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -1130,7 +1125,7 @@ contained within the polytope with the provided <cite>ambient_label</cite>.</p>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="id58">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ParentMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Surjective.Injective.ParentMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id58" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">ParentMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Surjective.Injective.ParentMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id58" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
 <dl class="py method">
 <dt class="sig sig-object py" id="id59">
@@ -1141,7 +1136,7 @@ contained within the polytope with the provided <cite>ambient_label</cite>.</p>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="id60">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SubcategoryMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Surjective.Injective.SubcategoryMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id60" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">SubcategoryMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Surjective.Injective.SubcategoryMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id60" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
 <dl class="py method">
 <dt class="sig sig-object py" id="id61">
@@ -1155,7 +1150,7 @@ contained within the polytope with the provided <cite>ambient_label</cite>.</p>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="id62">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">ImmersionsCategory.Surjective.Injective.</span></span><span class="sig-name descname"><span class="pre">ElementMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Surjective.Injective.ElementMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id62" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">ImmersionsCategory.Surjective.Injective.</span></span><span class="sig-name descname"><span class="pre">ElementMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Surjective.Injective.ElementMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id62" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
 <dl class="py method">
 <dt class="sig sig-object py" id="id63">
@@ -1163,11 +1158,11 @@ contained within the polytope with the provided <cite>ambient_label</cite>.</p>
 <dd><p>Return <cite>True</cite> if the surjective embedding is a relabeling. This means that each subunion is a singleton.</p>
 <p>A relabeling can be converted to a partition.</p>
 <p>EXAMPLES:</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span> <span class="nn">pet_salon</span> <span class="kn">import</span> <span class="n">rectangle</span><span class="p">,</span> <span class="n">PolytopeUnions</span><span class="p">,</span> <span class="n">Partitions</span>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">pet_salon</span><span class="w"> </span><span class="kn">import</span> <span class="n">rectangle</span><span class="p">,</span> <span class="n">PolytopeUnions</span><span class="p">,</span> <span class="n">Partitions</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">PU</span> <span class="o">=</span> <span class="n">PolytopeUnions</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="n">QQ</span><span class="p">)</span>
-<span class="n">sage</span><span class="p">:</span> <span class="n">U</span> <span class="o">=</span> <span class="n">PU</span><span class="p">({</span><span class="mi">0</span><span class="p">:</span> <span class="n">rectangle</span><span class="p">(</span><span class="n">QQ</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="mi">1</span><span class="p">:</span> <span class="n">rectangle</span><span class="p">(</span><span class="n">QQ</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">)},</span> <span class="n">name</span><span class="o">=</span><span class="s1">&#39;U&#39;</span><span class="p">)</span>
-<span class="n">sage</span><span class="p">:</span> <span class="n">V</span> <span class="o">=</span> <span class="n">PU</span><span class="p">({</span><span class="s1">&#39;a&#39;</span><span class="p">:</span> <span class="n">rectangle</span><span class="p">(</span><span class="n">QQ</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="s1">&#39;b&#39;</span><span class="p">:</span> <span class="n">rectangle</span><span class="p">(</span><span class="n">QQ</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">)})</span>
-<span class="n">sage</span><span class="p">:</span> <span class="n">emb</span> <span class="o">=</span> <span class="n">U</span><span class="o">.</span><span class="n">relabel</span><span class="p">({</span><span class="mi">0</span><span class="p">:</span><span class="s1">&#39;a&#39;</span><span class="p">,</span> <span class="mi">1</span><span class="p">:</span><span class="s1">&#39;b&#39;</span><span class="p">},</span> <span class="n">mapping</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">U</span> <span class="o">=</span> <span class="n">PU</span><span class="p">({</span><span class="mi">0</span><span class="p">:</span> <span class="n">rectangle</span><span class="p">(</span><span class="n">QQ</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="mi">1</span><span class="p">:</span> <span class="n">rectangle</span><span class="p">(</span><span class="n">QQ</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">)},</span> <span class="n">name</span><span class="o">=</span><span class="s1">'U'</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">V</span> <span class="o">=</span> <span class="n">PU</span><span class="p">({</span><span class="s1">'a'</span><span class="p">:</span> <span class="n">rectangle</span><span class="p">(</span><span class="n">QQ</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="s1">'b'</span><span class="p">:</span> <span class="n">rectangle</span><span class="p">(</span><span class="n">QQ</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">)})</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">emb</span> <span class="o">=</span> <span class="n">U</span><span class="o">.</span><span class="n">relabel</span><span class="p">({</span><span class="mi">0</span><span class="p">:</span><span class="s1">'a'</span><span class="p">,</span> <span class="mi">1</span><span class="p">:</span><span class="s1">'b'</span><span class="p">},</span> <span class="n">mapping</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">emb</span><span class="o">.</span><span class="n">codomain</span><span class="p">()</span> <span class="o">==</span> <span class="n">V</span>
 <span class="kc">True</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">emb</span><span class="o">.</span><span class="n">is_relabeling</span><span class="p">()</span>
@@ -1178,7 +1173,7 @@ contained within the polytope with the provided <cite>ambient_label</cite>.</p>
 <span class="n">sage</span><span class="p">:</span> <span class="n">part</span><span class="o">.</span><span class="n">codomain</span><span class="p">()</span><span class="o">==</span><span class="n">V</span>
 <span class="kc">True</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">part</span><span class="o">.</span><span class="n">subunion_labels</span><span class="p">()</span>
-<span class="p">{</span><span class="mi">0</span><span class="p">:</span> <span class="p">[</span><span class="s1">&#39;a&#39;</span><span class="p">],</span> <span class="mi">1</span><span class="p">:</span> <span class="p">[</span><span class="s1">&#39;b&#39;</span><span class="p">]}</span>
+<span class="p">{</span><span class="mi">0</span><span class="p">:</span> <span class="p">[</span><span class="s1">'a'</span><span class="p">],</span> <span class="mi">1</span><span class="p">:</span> <span class="p">[</span><span class="s1">'b'</span><span class="p">]}</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -1187,7 +1182,7 @@ contained within the polytope with the provided <cite>ambient_label</cite>.</p>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="id64">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">ImmersionsCategory.Surjective.Injective.</span></span><span class="sig-name descname"><span class="pre">ParentMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Surjective.Injective.ParentMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id64" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">ImmersionsCategory.Surjective.Injective.</span></span><span class="sig-name descname"><span class="pre">ParentMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Surjective.Injective.ParentMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id64" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
 <dl class="py method">
 <dt class="sig sig-object py" id="id65">
@@ -1198,7 +1193,7 @@ contained within the polytope with the provided <cite>ambient_label</cite>.</p>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="id66">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">ImmersionsCategory.Surjective.Injective.</span></span><span class="sig-name descname"><span class="pre">SubcategoryMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Surjective.Injective.SubcategoryMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id66" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">ImmersionsCategory.Surjective.Injective.</span></span><span class="sig-name descname"><span class="pre">SubcategoryMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Surjective.Injective.SubcategoryMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id66" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
 <dl class="py method">
 <dt class="sig sig-object py" id="id67">
@@ -1210,7 +1205,7 @@ contained within the polytope with the provided <cite>ambient_label</cite>.</p>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="id68">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">ImmersionsCategory.Surjective.</span></span><span class="sig-name descname"><span class="pre">ParentMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Surjective.ParentMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id68" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">ImmersionsCategory.Surjective.</span></span><span class="sig-name descname"><span class="pre">ParentMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Surjective.ParentMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id68" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
 <dl class="py method">
 <dt class="sig sig-object py" id="id69">
@@ -1221,7 +1216,7 @@ contained within the polytope with the provided <cite>ambient_label</cite>.</p>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="id70">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">ImmersionsCategory.Surjective.</span></span><span class="sig-name descname"><span class="pre">SubcategoryMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Surjective.SubcategoryMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id70" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">ImmersionsCategory.Surjective.</span></span><span class="sig-name descname"><span class="pre">SubcategoryMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#ImmersionsCategory.Surjective.SubcategoryMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id70" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
 <dl class="py method">
 <dt class="sig sig-object py" id="id71">
@@ -1233,7 +1228,7 @@ contained within the polytope with the provided <cite>ambient_label</cite>.</p>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="pet_salon.immersion.Partition">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">pet_salon.immersion.</span></span><span class="sig-name descname"><span class="pre">Partition</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">parent</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">surjective_embedding</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">name</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/pet_salon/immersion.html#Partition"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.immersion.Partition" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pet_salon.immersion.</span></span><span class="sig-name descname"><span class="pre">Partition</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">parent</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">surjective_embedding</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">name</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/pet_salon/immersion.html#Partition"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.immersion.Partition" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">Element</span></code></p>
 <dl class="py method">
 <dt class="sig sig-object py" id="pet_salon.immersion.Partition.surjective_embedding">
@@ -1245,14 +1240,14 @@ contained within the polytope with the provided <cite>ambient_label</cite>.</p>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="pet_salon.immersion.Partitions">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">pet_salon.immersion.</span></span><span class="sig-name descname"><span class="pre">Partitions</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">ambient_union</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/pet_salon/immersion.html#Partitions"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.immersion.Partitions" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pet_salon.immersion.</span></span><span class="sig-name descname"><span class="pre">Partitions</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">ambient_union</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/pet_salon/immersion.html#Partitions"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.immersion.Partitions" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">UniqueRepresentation</span></code>, <code class="xref py py-class docutils literal notranslate"><span class="pre">Parent</span></code></p>
 <p>The collection of partitions of a polytope union.</p>
 <p>EXAMPLES:</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span> <span class="nn">pet_salon</span> <span class="kn">import</span> <span class="n">PolytopeUnions</span><span class="p">,</span> <span class="n">rectangle</span>
-<span class="n">sage</span><span class="p">:</span> <span class="kn">from</span> <span class="nn">pet_salon.immersion</span> <span class="kn">import</span> <span class="n">Partitions</span>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">pet_salon</span><span class="w"> </span><span class="kn">import</span> <span class="n">PolytopeUnions</span><span class="p">,</span> <span class="n">rectangle</span>
+<span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">pet_salon.immersion</span><span class="w"> </span><span class="kn">import</span> <span class="n">Partitions</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">U</span> <span class="o">=</span> <span class="n">PolytopeUnions</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="n">QQ</span><span class="p">)</span>
-<span class="n">sage</span><span class="p">:</span> <span class="n">union</span> <span class="o">=</span> <span class="n">U</span><span class="p">(</span><span class="n">rectangle</span><span class="p">(</span><span class="n">QQ</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="n">name</span><span class="o">=</span><span class="s1">&#39;2-cube&#39;</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">union</span> <span class="o">=</span> <span class="n">U</span><span class="p">(</span><span class="n">rectangle</span><span class="p">(</span><span class="n">QQ</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="n">name</span><span class="o">=</span><span class="s1">'2-cube'</span><span class="p">)</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">union</span>
 <span class="mi">2</span><span class="o">-</span><span class="n">cube</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">P</span> <span class="o">=</span> <span class="n">Partitions</span><span class="p">(</span><span class="n">union</span><span class="p">)</span>
@@ -1296,18 +1291,18 @@ passed to the constructor of the partition, allowing it to be provided with a na
 
 <dl class="py class">
 <dt class="sig sig-object py" id="pet_salon.immersion.PartitionsCategory">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">pet_salon.immersion.</span></span><span class="sig-name descname"><span class="pre">PartitionsCategory</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">options</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/pet_salon/immersion.html#PartitionsCategory"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.immersion.PartitionsCategory" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pet_salon.immersion.</span></span><span class="sig-name descname"><span class="pre">PartitionsCategory</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">options</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/pet_salon/immersion.html#PartitionsCategory"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.immersion.PartitionsCategory" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">Category</span></code></p>
 <p>The category of polyhedral decompositions of an ambient polyhedral union.</p>
 <p>EXAMPLES:</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span> <span class="nn">pet_salon.immersion</span> <span class="kn">import</span> <span class="n">PartitionsCategory</span>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">pet_salon.immersion</span><span class="w"> </span><span class="kn">import</span> <span class="n">PartitionsCategory</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">PartitionsCategory</span><span class="p">()</span>
 <span class="n">Category</span> <span class="n">of</span> <span class="n">partitions</span> <span class="n">of</span> <span class="n">a</span> <span class="n">polytope</span> <span class="n">union</span>
 </pre></div>
 </div>
 <dl class="py class">
 <dt class="sig sig-object py" id="pet_salon.immersion.PartitionsCategory.ElementMethods">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ElementMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#PartitionsCategory.ElementMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.immersion.PartitionsCategory.ElementMethods" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">ElementMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#PartitionsCategory.ElementMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.immersion.PartitionsCategory.ElementMethods" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
 <dl class="py method">
 <dt class="sig sig-object py" id="pet_salon.immersion.PartitionsCategory.ElementMethods.ambient_labels">
@@ -1338,7 +1333,7 @@ the respective <a href="#id72"><span class="problematic" id="id73">`</span></a>P
 <span class="sig-name descname"><span class="pre">restriction</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">labels</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/pet_salon/immersion.html#PartitionsCategory.ElementMethods.restriction"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.immersion.PartitionsCategory.ElementMethods.restriction" title="Link to this definition"></a></dt>
 <dd><p>Return the restriction of the partition to the provided labels.</p>
 <p>EXAMPLES:</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span> <span class="nn">pet_salon.pam_examples</span> <span class="kn">import</span> <span class="n">integer_multiplication</span>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">pet_salon.pam_examples</span><span class="w"> </span><span class="kn">import</span> <span class="n">integer_multiplication</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">part</span> <span class="o">=</span> <span class="n">integer_multiplication</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="n">QQ</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span><span class="o">.</span><span class="n">splitting</span><span class="p">()</span><span class="o">.</span><span class="n">partition</span><span class="p">()</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">part</span>
 <span class="n">Partition</span> <span class="n">of</span> <span class="mi">4</span> <span class="n">small</span> <span class="mi">2</span><span class="o">-</span><span class="n">cubes</span> <span class="n">into</span> <span class="mi">16</span> <span class="n">subpolytopes</span>
@@ -1376,7 +1371,7 @@ representing the pieces of the polytope with the provided <cite>ambient_label</c
 
 <dl class="py class">
 <dt class="sig sig-object py" id="pet_salon.immersion.PartitionsCategory.ParentMethods">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ParentMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#PartitionsCategory.ParentMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.immersion.PartitionsCategory.ParentMethods" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">ParentMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#PartitionsCategory.ParentMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.immersion.PartitionsCategory.ParentMethods" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
 <dl class="py method">
 <dt class="sig sig-object py" id="pet_salon.immersion.PartitionsCategory.ParentMethods.ambient_union">
@@ -1398,11 +1393,11 @@ representing the pieces of the polytope with the provided <cite>ambient_label</c
 <dt class="sig sig-object py" id="pet_salon.immersion.PartitionsCategory.ParentMethods.piecewise_affine_maps">
 <span class="sig-name descname"><span class="pre">piecewise_affine_maps</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/pet_salon/immersion.html#PartitionsCategory.ParentMethods.piecewise_affine_maps"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.immersion.PartitionsCategory.ParentMethods.piecewise_affine_maps" title="Link to this definition"></a></dt>
 <dd><p>EXAMPLES:</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="k">class</span> <span class="nc">Foo</span><span class="p">:</span>
-<span class="o">....</span><span class="p">:</span>     <span class="k">def</span> <span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">x</span><span class="p">):</span>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="k">class</span><span class="w"> </span><span class="nc">Foo</span><span class="p">:</span>
+<span class="o">....</span><span class="p">:</span>     <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">x</span><span class="p">):</span>
 <span class="o">....</span><span class="p">:</span>         <span class="bp">self</span><span class="o">.</span><span class="n">_x</span> <span class="o">=</span> <span class="n">x</span>
 <span class="o">....</span><span class="p">:</span>     <span class="nd">@cached_method</span>
-<span class="o">....</span><span class="p">:</span>     <span class="k">def</span> <span class="nf">f</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="o">....</span><span class="p">:</span>     <span class="k">def</span><span class="w"> </span><span class="nf">f</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
 <span class="o">....</span><span class="p">:</span>         <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">_x</span><span class="o">^</span><span class="mi">2</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">a</span> <span class="o">=</span> <span class="n">Foo</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span>
 <span class="n">sage</span><span class="p">:</span> <span class="nb">print</span><span class="p">(</span><span class="n">a</span><span class="o">.</span><span class="n">f</span><span class="o">.</span><span class="n">cache</span><span class="p">)</span>
@@ -1434,7 +1429,7 @@ representing the pieces of the polytope with the provided <cite>ambient_label</c
 <span class="sig-name descname"><span class="pre">super_categories</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/pet_salon/immersion.html#PartitionsCategory.super_categories"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.immersion.PartitionsCategory.super_categories" title="Link to this definition"></a></dt>
 <dd><p>Return the categories subdivisions automatically belong to.</p>
 <p>EXAMPLES:</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span> <span class="nn">pet_salon.immersion</span> <span class="kn">import</span> <span class="n">PartitionsCategory</span>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">pet_salon.immersion</span><span class="w"> </span><span class="kn">import</span> <span class="n">PartitionsCategory</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">C</span> <span class="o">=</span> <span class="n">PartitionsCategory</span><span class="p">()</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">C</span><span class="o">.</span><span class="n">super_categories</span><span class="p">()</span>
 <span class="p">[</span><span class="n">Category</span> <span class="n">of</span> <span class="n">sets</span><span class="p">]</span>
@@ -1446,7 +1441,7 @@ representing the pieces of the polytope with the provided <cite>ambient_label</c
 
 <dl class="py class">
 <dt class="sig sig-object py" id="id74">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">PartitionsCategory.</span></span><span class="sig-name descname"><span class="pre">ElementMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#PartitionsCategory.ElementMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id74" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">PartitionsCategory.</span></span><span class="sig-name descname"><span class="pre">ElementMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#PartitionsCategory.ElementMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id74" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
 <dl class="py method">
 <dt class="sig sig-object py" id="id75">
@@ -1477,7 +1472,7 @@ the respective <a href="#id79"><span class="problematic" id="id80">`</span></a>P
 <span class="sig-name descname"><span class="pre">restriction</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">labels</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/pet_salon/immersion.html#PartitionsCategory.ElementMethods.restriction"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id81" title="Link to this definition"></a></dt>
 <dd><p>Return the restriction of the partition to the provided labels.</p>
 <p>EXAMPLES:</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span> <span class="nn">pet_salon.pam_examples</span> <span class="kn">import</span> <span class="n">integer_multiplication</span>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">pet_salon.pam_examples</span><span class="w"> </span><span class="kn">import</span> <span class="n">integer_multiplication</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">part</span> <span class="o">=</span> <span class="n">integer_multiplication</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="n">QQ</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span><span class="o">.</span><span class="n">splitting</span><span class="p">()</span><span class="o">.</span><span class="n">partition</span><span class="p">()</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">part</span>
 <span class="n">Partition</span> <span class="n">of</span> <span class="mi">4</span> <span class="n">small</span> <span class="mi">2</span><span class="o">-</span><span class="n">cubes</span> <span class="n">into</span> <span class="mi">16</span> <span class="n">subpolytopes</span>
@@ -1515,7 +1510,7 @@ representing the pieces of the polytope with the provided <cite>ambient_label</c
 
 <dl class="py class">
 <dt class="sig sig-object py" id="id85">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">PartitionsCategory.</span></span><span class="sig-name descname"><span class="pre">ParentMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#PartitionsCategory.ParentMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id85" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">PartitionsCategory.</span></span><span class="sig-name descname"><span class="pre">ParentMethods</span></span><a class="reference internal" href="_modules/pet_salon/immersion.html#PartitionsCategory.ParentMethods"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id85" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
 <dl class="py method">
 <dt class="sig sig-object py" id="id86">
@@ -1537,11 +1532,11 @@ representing the pieces of the polytope with the provided <cite>ambient_label</c
 <dt class="sig sig-object py" id="id89">
 <span class="sig-name descname"><span class="pre">piecewise_affine_maps</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/pet_salon/immersion.html#PartitionsCategory.ParentMethods.piecewise_affine_maps"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#id89" title="Link to this definition"></a></dt>
 <dd><p>EXAMPLES:</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="k">class</span> <span class="nc">Foo</span><span class="p">:</span>
-<span class="o">....</span><span class="p">:</span>     <span class="k">def</span> <span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">x</span><span class="p">):</span>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="k">class</span><span class="w"> </span><span class="nc">Foo</span><span class="p">:</span>
+<span class="o">....</span><span class="p">:</span>     <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">x</span><span class="p">):</span>
 <span class="o">....</span><span class="p">:</span>         <span class="bp">self</span><span class="o">.</span><span class="n">_x</span> <span class="o">=</span> <span class="n">x</span>
 <span class="o">....</span><span class="p">:</span>     <span class="nd">@cached_method</span>
-<span class="o">....</span><span class="p">:</span>     <span class="k">def</span> <span class="nf">f</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="o">....</span><span class="p">:</span>     <span class="k">def</span><span class="w"> </span><span class="nf">f</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
 <span class="o">....</span><span class="p">:</span>         <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">_x</span><span class="o">^</span><span class="mi">2</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">a</span> <span class="o">=</span> <span class="n">Foo</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span>
 <span class="n">sage</span><span class="p">:</span> <span class="nb">print</span><span class="p">(</span><span class="n">a</span><span class="o">.</span><span class="n">f</span><span class="o">.</span><span class="n">cache</span><span class="p">)</span>
@@ -1573,10 +1568,10 @@ representing the pieces of the polytope with the provided <cite>ambient_label</c
 <span class="sig-prename descclassname"><span class="pre">pet_salon.immersion.</span></span><span class="sig-name descname"><span class="pre">SurjectiveEmbeddings</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">ambient_union</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/pet_salon/immersion.html#SurjectiveEmbeddings"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.immersion.SurjectiveEmbeddings" title="Link to this definition"></a></dt>
 <dd><p>Construct the collection of surjective embedings into the provided ambient union.</p>
 <p>EXAMPLES:</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span> <span class="nn">pet_salon</span> <span class="kn">import</span> <span class="n">PolytopeUnions</span><span class="p">,</span> <span class="n">rectangle</span>
-<span class="n">sage</span><span class="p">:</span> <span class="kn">from</span> <span class="nn">pet_salon.immersion</span> <span class="kn">import</span> <span class="n">SurjectiveEmbeddings</span>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">pet_salon</span><span class="w"> </span><span class="kn">import</span> <span class="n">PolytopeUnions</span><span class="p">,</span> <span class="n">rectangle</span>
+<span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">pet_salon.immersion</span><span class="w"> </span><span class="kn">import</span> <span class="n">SurjectiveEmbeddings</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">U</span> <span class="o">=</span> <span class="n">PolytopeUnions</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="n">QQ</span><span class="p">)</span>
-<span class="n">sage</span><span class="p">:</span> <span class="n">union</span> <span class="o">=</span> <span class="n">U</span><span class="p">(</span><span class="n">rectangle</span><span class="p">(</span><span class="n">QQ</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="n">name</span><span class="o">=</span><span class="s1">&#39;2-cube&#39;</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">union</span> <span class="o">=</span> <span class="n">U</span><span class="p">(</span><span class="n">rectangle</span><span class="p">(</span><span class="n">QQ</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="n">name</span><span class="o">=</span><span class="s1">'2-cube'</span><span class="p">)</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">union</span>
 <span class="mi">2</span><span class="o">-</span><span class="n">cube</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">P</span> <span class="o">=</span> <span class="n">SurjectiveEmbeddings</span><span class="p">(</span><span class="n">union</span><span class="p">)</span>
@@ -1601,10 +1596,10 @@ representing the pieces of the polytope with the provided <cite>ambient_label</c
 <span class="sig-prename descclassname"><span class="pre">pet_salon.immersion.</span></span><span class="sig-name descname"><span class="pre">SurjectiveImmersions</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">ambient_union</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/pet_salon/immersion.html#SurjectiveImmersions"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.immersion.SurjectiveImmersions" title="Link to this definition"></a></dt>
 <dd><p>Construct the collection of surjective embedings into the provided ambient union.</p>
 <p>EXAMPLES:</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span> <span class="nn">pet_salon</span> <span class="kn">import</span> <span class="n">PolytopeUnions</span><span class="p">,</span> <span class="n">rectangle</span>
-<span class="n">sage</span><span class="p">:</span> <span class="kn">from</span> <span class="nn">pet_salon.immersion</span> <span class="kn">import</span> <span class="n">SurjectiveImmersions</span>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">pet_salon</span><span class="w"> </span><span class="kn">import</span> <span class="n">PolytopeUnions</span><span class="p">,</span> <span class="n">rectangle</span>
+<span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">pet_salon.immersion</span><span class="w"> </span><span class="kn">import</span> <span class="n">SurjectiveImmersions</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">U</span> <span class="o">=</span> <span class="n">PolytopeUnions</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="n">QQ</span><span class="p">)</span>
-<span class="n">sage</span><span class="p">:</span> <span class="n">union</span> <span class="o">=</span> <span class="n">U</span><span class="p">(</span><span class="n">rectangle</span><span class="p">(</span><span class="n">QQ</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="n">name</span><span class="o">=</span><span class="s1">&#39;2-cube&#39;</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">union</span> <span class="o">=</span> <span class="n">U</span><span class="p">(</span><span class="n">rectangle</span><span class="p">(</span><span class="n">QQ</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="n">name</span><span class="o">=</span><span class="s1">'2-cube'</span><span class="p">)</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">union</span>
 <span class="mi">2</span><span class="o">-</span><span class="n">cube</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">P</span> <span class="o">=</span> <span class="n">SurjectiveImmersions</span><span class="p">(</span><span class="n">union</span><span class="p">)</span>

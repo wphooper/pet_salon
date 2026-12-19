@@ -2,13 +2,12 @@
 
 Currently, to setup Sage to be able to compile the documentation, I am using:
 ```bash
-sage -pip install sphinx sphinx_rtd_theme myst-parser
+pip install sphinx sphinx_rtd_theme myst-parser
 ```
 
 Then from the `sphinx/` subdirectory I am running the command
 
 ```bash
-sage -sh -c "make html"
 make html
 ```
 

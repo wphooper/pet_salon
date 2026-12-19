@@ -1,3 +1,5 @@
+
+
 <!DOCTYPE html>
 <html class="writer-html5" lang="en" data-content_root="./">
 <head>
@@ -5,20 +7,16 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>pet_salon.pam_examples module &mdash; pet_salon 0.0.4 documentation</title>
-      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=80d5e7a1" />
-      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=19f00094" />
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
 
   
-  <!--[if lt IE 9]>
-    <script src="_static/js/html5shiv.min.js"></script>
-  <![endif]-->
-  
-        <script src="_static/jquery.js?v=5d32c60e"></script>
-        <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-        <script src="_static/documentation_options.js?v=8c5712d9"></script>
-        <script src="_static/doctools.js?v=9a2dae69"></script>
-        <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
-        <script async="async" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+      <script src="_static/jquery.js?v=5d32c60e"></script>
+      <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="_static/documentation_options.js?v=8c5712d9"></script>
+      <script src="_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+      <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
     <script src="_static/js/theme.js"></script>
     <link rel="index" title="Index" href="genindex.html" />
     <link rel="search" title="Search" href="search.html" />
@@ -37,9 +35,6 @@
           <a href="index.html" class="icon icon-home">
             pet_salon
           </a>
-              <div class="version">
-                0.0.4
-              </div>
 <div role="search">
   <form id="rtd-search-form" class="wy-form" action="search.html" method="get">
     <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
@@ -109,7 +104,7 @@
 <p>Examples of Piecewise Affine Maps</p>
 <dl class="py class">
 <dt class="sig sig-object py" id="pet_salon.pam_examples.CombinatorialConvexPolygonTriangulation">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">pet_salon.pam_examples.</span></span><span class="sig-name descname"><span class="pre">CombinatorialConvexPolygonTriangulation</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">n</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">triangles</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">edges</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/pet_salon/pam_examples.html#CombinatorialConvexPolygonTriangulation"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.pam_examples.CombinatorialConvexPolygonTriangulation" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pet_salon.pam_examples.</span></span><span class="sig-name descname"><span class="pre">CombinatorialConvexPolygonTriangulation</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">n</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">triangles</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">edges</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/pet_salon/pam_examples.html#CombinatorialConvexPolygonTriangulation"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.pam_examples.CombinatorialConvexPolygonTriangulation" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
 <p>A class to represent a combinatorial convex polygon triangulation.</p>
 <section id="attributes">
@@ -196,7 +191,7 @@
 <p>The domain will be the cube <span class="math notranslate nohighlight">\([0, 1]^d\)</span> with <span class="math notranslate nohighlight">\(d\)</span> the <code class="docutils literal notranslate"><span class="pre">dimension</span></code>. The map will be defined over the provided field. The parameter <span class="math notranslate nohighlight">\(k\)</span> should be an integer that is at least <span class="math notranslate nohighlight">\(1\)</span>.</p>
 <p>EXAMPLES</p>
 <p>Multiplication by 3 in two dimensions:</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span> <span class="nn">pet_salon.pam_examples</span> <span class="kn">import</span> <span class="n">integer_multiplication</span>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">pet_salon.pam_examples</span><span class="w"> </span><span class="kn">import</span> <span class="n">integer_multiplication</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">f</span> <span class="o">=</span> <span class="n">integer_multiplication</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="n">QQ</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">f</span>
 <span class="n">Multiplication</span> <span class="n">by</span> <span class="mi">3</span> <span class="ow">in</span> <span class="n">the</span> <span class="mi">2</span><span class="o">-</span><span class="n">torus</span> <span class="n">defined</span> <span class="n">over</span> <span class="n">Rational</span> <span class="n">Field</span>
@@ -219,7 +214,7 @@
 
 <dl class="py function">
 <dt class="sig sig-object py" id="pet_salon.pam_examples.polygon_triangulation_mapping">
-<span class="sig-prename descclassname"><span class="pre">pet_salon.pam_examples.</span></span><span class="sig-name descname"><span class="pre">polygon_triangulation_mapping</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">field</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">vertices</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">triangles</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">vertex_action=&lt;function</span> <span class="pre">&lt;lambda&gt;</span> <span class="pre">at</span> <span class="pre">0x7fcb58f16e80&gt;</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/pet_salon/pam_examples.html#polygon_triangulation_mapping"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.pam_examples.polygon_triangulation_mapping" title="Link to this definition"></a></dt>
+<span class="sig-prename descclassname"><span class="pre">pet_salon.pam_examples.</span></span><span class="sig-name descname"><span class="pre">polygon_triangulation_mapping</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">field</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">vertices</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">triangles</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">vertex_action</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">&lt;function</span> <span class="pre">&lt;lambda&gt;</span> <span class="pre">at</span> <span class="pre">0x7efe75bc63e0&gt;</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/pet_salon/pam_examples.html#polygon_triangulation_mapping"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.pam_examples.polygon_triangulation_mapping" title="Link to this definition"></a></dt>
 <dd><p>Return a Piecewise Affine Mapping of a convex n-gon that acts affinely on each triangle in a triangulation.</p>
 <p>Parameters determine the convex n-gon, a triangulation of it, and a (dihedral) action on vertices.</p>
 <dl class="field-list simple">
@@ -236,7 +231,7 @@
 
 <dl class="py function">
 <dt class="sig sig-object py" id="pet_salon.pam_examples.quadrilateral_map">
-<span class="sig-prename descclassname"><span class="pre">pet_salon.pam_examples.</span></span><span class="sig-name descname"><span class="pre">quadrilateral_map</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">field</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">vertices_or_vertex</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">vertex_action=&lt;function</span> <span class="pre">&lt;lambda&gt;</span> <span class="pre">at</span> <span class="pre">0x7fcb58f16a20&gt;</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">start_triangulation=0</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/pet_salon/pam_examples.html#quadrilateral_map"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.pam_examples.quadrilateral_map" title="Link to this definition"></a></dt>
+<span class="sig-prename descclassname"><span class="pre">pet_salon.pam_examples.</span></span><span class="sig-name descname"><span class="pre">quadrilateral_map</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">field</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">vertices_or_vertex</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">vertex_action</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">&lt;function</span> <span class="pre">&lt;lambda&gt;</span> <span class="pre">at</span> <span class="pre">0x7efe75bc7b00&gt;</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">start_triangulation</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/pet_salon/pam_examples.html#quadrilateral_map"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.pam_examples.quadrilateral_map" title="Link to this definition"></a></dt>
 <dd></dd></dl>
 
 </section>

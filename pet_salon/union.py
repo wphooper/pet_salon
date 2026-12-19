@@ -62,6 +62,8 @@ def is_nonoverlapping(polytope_collection):
     if length(polytope_collection) == infinity:
         raise ValueError('is_nonoverlapping only works for finite collections of polytopes!')
     polytopes = list(polytope_collection)
+    if len(polytopes) < 2:
+        return True
     int_dim = polytopes[0].affine_hull().dimension()
     for i in range(len(polytopes)):
         p1 = polytopes[i]
@@ -337,10 +339,10 @@ class PolytopeUnionsCategory(Category):
             else:
                 new_dict = function_mapping(new_labels, self.polytope)
                 if length(new_dict) < infinity:
-                    return self.parent().with_different_axioms(finite=True, nonoverlapping = is_nonoverlapping)(new_dict)
+                    return self.parent().with_different_axioms(finite=True, nonoverlapping = nonoverlapping)(new_dict)
                 else:
                     if nonoverlapping:
-                        return self.parent().with_different_axioms(nonoverlapping = is_nonoverlapping)(new_dict)
+                        return self.parent().with_different_axioms(nonoverlapping = nonoverlapping)(new_dict)
                     else:
                         return self.parent()(new_dict)
 
@@ -394,14 +396,18 @@ class PolytopeUnionsCategory(Category):
             for label, p in self.polytopes().items():
                 return p.affine_hull().dimension()
 
-        def _test_intrinsic_dimension(self):
-            r'''
-            Test that all polytopes in the union have the same intrinsic dimension.
-            '''
-            int_dim = self.intrinsic_dimension()
-            for label, p in self.polytopes().items():
-                if p.affine_hull().dimension() != int_dim:
-                    raise ValueError(f'The intrinsic dimension of the union is {int_dim} but the polytope with label {label} has dimension {p.affine_hull().dimension()}. This is inconsistent.')
+    def _test_intrinsic_dimension(self, tester=None, limit=20):
+        r'''
+        Test that all polytopes in the union have the same intrinsic dimension.
+        '''
+        int_dim = self.intrinsic_dimension()
+        if self.is_finite():
+            items = self.polytopes().items()
+        else:
+            items = [pair for pair, _ in zip(self.polytopes().items(), range(limit))]
+        for label, p in items:
+            if p.affine_hull().dimension() != int_dim:
+                raise ValueError(f'The intrinsic dimension of the union is {int_dim} but the polytope with label {label} has dimension {p.affine_hull().dimension()}. This is inconsistent.')
 
     class Finite(CategoryWithAxiom):
         r"""

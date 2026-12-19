@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pet_salon"
+version = "0.0.4"
+description = "Polytope Exchange Transformations in SageMath"
+readme = "README.md"
+authors = [
+    { name = "W. Patrick Hooper", email = "whooper@ccny.cuny.edu" },
+]
+license = "GPL-2.0-or-later"
+license-files = ["LICENSE"]
+keywords = [
+    "polytope exchange",
+    "polygon exchange",
+    "PET",
+    "piecewise isometry",
+    "piecewise affine",
+]
+classifiers = [
+    "Development Status :: 2 - Pre-Alpha",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python",
+    "Topic :: Scientific/Engineering :: Mathematics",
+]
+dependencies = ["frozendict"]
+
+[project.urls]
+Homepage = "https://github.com/wphooper/pet_salon"
+
+[tool.setuptools]
+packages = ["pet_salon", "pet_salon.affine_gps"]
+include-package-data = true

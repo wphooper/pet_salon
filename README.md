@@ -5,23 +5,18 @@ A [SageMath](https://www.sagemath.org/) package to experiment with Polytope Exch
 
 First you need to install the prerequisites. We assume a recent version of [SageMath](https://www.sagemath.org/) has already been installed and is accessible from the command line.
 
-We currently use [frozendict](https://github.com/Marco-Sulla/python-frozendict). To install it run:
-```
-sage -pip install frozendict
-```
-
 To download the software you can run the following from the command line (assuming `git` has been installed):
 ```
 git clone https://github.com/wphooper/pet_salon.git
 ```
-This will create a subdirectory called `pet_salon` and put this software into it. Change into the `pet_salon` directory. You should see 'README.md' and the other files from this repository. To install, from inside this directory run the command:
+This will create a subdirectory called `pet_salon` and put this software into it. Change into the `pet_salon` directory. You should see 'README.md' and the other files from this repository. To install, from inside this directory, run `sage` from within this directory and then type
 ```
-sage -pip install .
+%pip install .
 ```
 
-To reinstall use:
+To reinstall `pet_salon` run the following from within `sage` run from the directory containing `pet_salon`.
 ```
-sage -pip install --upgrade --force-reinstall .
+%pip install --upgrade --force-reinstall .
 ```
 
 ## To test
@@ -55,6 +50,10 @@ So far, this software has been written by:
 ## Acknowledgement
 
 This software was developed by Hooper at a time when he was supported by a grant from the Simon's Foundation and by a PSC-CUNY grant.
+
+## Other packages in use
+
+We currently use [frozendict](https://github.com/Marco-Sulla/python-frozendict). It should be installed automatically when you install `pet_salon`.
 
 ## Picture of a PET
 

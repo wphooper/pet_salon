@@ -1,3 +1,5 @@
+
+
 <!DOCTYPE html>
 <html class="writer-html5" lang="en" data-content_root="./">
 <head>
@@ -5,19 +7,15 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>pet_salon.plot module &mdash; pet_salon 0.0.4 documentation</title>
-      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=80d5e7a1" />
-      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=19f00094" />
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
 
   
-  <!--[if lt IE 9]>
-    <script src="_static/js/html5shiv.min.js"></script>
-  <![endif]-->
-  
-        <script src="_static/jquery.js?v=5d32c60e"></script>
-        <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-        <script src="_static/documentation_options.js?v=8c5712d9"></script>
-        <script src="_static/doctools.js?v=9a2dae69"></script>
-        <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+      <script src="_static/jquery.js?v=5d32c60e"></script>
+      <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="_static/documentation_options.js?v=8c5712d9"></script>
+      <script src="_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="_static/js/theme.js"></script>
     <link rel="index" title="Index" href="genindex.html" />
     <link rel="search" title="Search" href="search.html" />
@@ -36,9 +34,6 @@
           <a href="index.html" class="icon icon-home">
             pet_salon
           </a>
-              <div class="version">
-                0.0.4
-              </div>
 <div role="search">
   <form id="rtd-search-form" class="wy-form" action="search.html" method="get">
     <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
@@ -126,21 +121,21 @@ label.</p>
 </dd>
 </dl>
 <p>EXAMPLES:</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span> <span class="nn">pet_salon.plot</span> <span class="kn">import</span> <span class="n">COLOR_CHOOSERS</span>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">pet_salon.plot</span><span class="w"> </span><span class="kn">import</span> <span class="n">COLOR_CHOOSERS</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">COLOR_CHOOSERS</span>
 <span class="p">[</span><span class="n">DeclareColorChooser</span><span class="p">,</span>
 <span class="n">RotationIntegerColorChooser</span><span class="p">(</span><span class="n">s</span><span class="o">=</span><span class="mf">0.75</span><span class="p">,</span> <span class="n">v</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">r</span><span class="o">=</span><span class="mf">0.6180339887498949</span><span class="p">),</span>
 <span class="n">RandomColorChooser</span><span class="p">(</span><span class="n">s</span><span class="o">=</span><span class="mf">0.75</span><span class="p">,</span> <span class="n">v</span><span class="o">=</span><span class="mi">1</span><span class="p">)]</span>
 
-<span class="n">sage</span><span class="p">:</span> <span class="kn">from</span> <span class="nn">pet_salon.plot</span> <span class="kn">import</span> <span class="n">get_color</span><span class="p">,</span> <span class="n">set_color</span>
+<span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">pet_salon.plot</span><span class="w"> </span><span class="kn">import</span> <span class="n">get_color</span><span class="p">,</span> <span class="n">set_color</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">get_color</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
 <span class="p">(</span><span class="mf">1.0</span><span class="p">,</span> <span class="mf">0.25</span><span class="p">,</span> <span class="mf">0.25</span><span class="p">)</span>
-<span class="n">sage</span><span class="p">:</span> <span class="n">set_color</span><span class="p">(</span><span class="s1">&#39;g&#39;</span><span class="p">,</span> <span class="s1">&#39;green&#39;</span><span class="p">)</span>
-<span class="n">sage</span><span class="p">:</span> <span class="n">get_color</span><span class="p">(</span><span class="s1">&#39;g&#39;</span><span class="p">)</span>
-<span class="s1">&#39;green&#39;</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">set_color</span><span class="p">(</span><span class="s1">'g'</span><span class="p">,</span> <span class="s1">'green'</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">get_color</span><span class="p">(</span><span class="s1">'g'</span><span class="p">)</span>
+<span class="s1">'green'</span>
 
-<span class="n">sage</span><span class="p">:</span> <span class="kn">from</span> <span class="nn">pet_salon.plot</span> <span class="kn">import</span> <span class="n">ROTATION_INTEGER_COLOR_CHOOSER</span>
-<span class="n">sage</span><span class="p">:</span> <span class="kn">from</span> <span class="nn">sage.misc.functional</span> <span class="kn">import</span> <span class="n">sqrt</span>
+<span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">pet_salon.plot</span><span class="w"> </span><span class="kn">import</span> <span class="n">ROTATION_INTEGER_COLOR_CHOOSER</span>
+<span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">sage.misc.functional</span><span class="w"> </span><span class="kn">import</span> <span class="n">sqrt</span>
 <span class="n">sage</span><span class="p">:</span> <span class="c1"># Use colors as bright as possible with a rotation by sqrt(2)-1:</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">ROTATION_INTEGER_COLOR_CHOOSER</span><span class="o">.</span><span class="n">change_parameters</span><span class="p">(</span><span class="n">s</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">v</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">r</span><span class="o">=</span><span class="n">sqrt</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span><span class="o">-</span><span class="mi">1</span><span class="p">)</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">get_color</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
@@ -149,14 +144,14 @@ label.</p>
 </div>
 <dl class="py class">
 <dt class="sig sig-object py" id="pet_salon.plot.ColorChooser">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">pet_salon.plot.</span></span><span class="sig-name descname"><span class="pre">ColorChooser</span></span><a class="reference internal" href="_modules/pet_salon/plot.html#ColorChooser"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.plot.ColorChooser" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pet_salon.plot.</span></span><span class="sig-name descname"><span class="pre">ColorChooser</span></span><a class="reference internal" href="_modules/pet_salon/plot.html#ColorChooser"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.plot.ColorChooser" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
 <p>Abstract class to choose a color for a provided label.</p>
 </dd></dl>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="pet_salon.plot.DeclareColorChooser">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">pet_salon.plot.</span></span><span class="sig-name descname"><span class="pre">DeclareColorChooser</span></span><a class="reference internal" href="_modules/pet_salon/plot.html#DeclareColorChooser"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.plot.DeclareColorChooser" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pet_salon.plot.</span></span><span class="sig-name descname"><span class="pre">DeclareColorChooser</span></span><a class="reference internal" href="_modules/pet_salon/plot.html#DeclareColorChooser"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.plot.DeclareColorChooser" title="Link to this definition"></a></dt>
 <dd><p>Bases: <a class="reference internal" href="#pet_salon.plot.ColorChooser" title="pet_salon.plot.ColorChooser"><code class="xref py py-class docutils literal notranslate"><span class="pre">ColorChooser</span></code></a></p>
 <p>This chooser lets the programmer explicitly choose a color for each label.</p>
 <dl class="py method">
@@ -168,14 +163,14 @@ label.</p>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="pet_salon.plot.RandomColorChooser">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">pet_salon.plot.</span></span><span class="sig-name descname"><span class="pre">RandomColorChooser</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">s</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">1</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">v</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">1</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/pet_salon/plot.html#RandomColorChooser"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.plot.RandomColorChooser" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pet_salon.plot.</span></span><span class="sig-name descname"><span class="pre">RandomColorChooser</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">s</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">1</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">v</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">1</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/pet_salon/plot.html#RandomColorChooser"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.plot.RandomColorChooser" title="Link to this definition"></a></dt>
 <dd><p>Bases: <a class="reference internal" href="#pet_salon.plot.ColorChooser" title="pet_salon.plot.ColorChooser"><code class="xref py py-class docutils literal notranslate"><span class="pre">ColorChooser</span></code></a></p>
 <p>Generates random colors with prechosen saturation and value.</p>
 </dd></dl>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="pet_salon.plot.RotationIntegerColorChooser">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">pet_salon.plot.</span></span><span class="sig-name descname"><span class="pre">RotationIntegerColorChooser</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">s</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">1</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">v</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">1</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">r</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/pet_salon/plot.html#RotationIntegerColorChooser"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.plot.RotationIntegerColorChooser" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pet_salon.plot.</span></span><span class="sig-name descname"><span class="pre">RotationIntegerColorChooser</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">s</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">1</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">v</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">1</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">r</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/pet_salon/plot.html#RotationIntegerColorChooser"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.plot.RotationIntegerColorChooser" title="Link to this definition"></a></dt>
 <dd><p>Bases: <a class="reference internal" href="#pet_salon.plot.ColorChooser" title="pet_salon.plot.ColorChooser"><code class="xref py py-class docutils literal notranslate"><span class="pre">ColorChooser</span></code></a></p>
 <p>Generates colors for integer labels using a rotation and hue.</p>
 <dl class="py method">
@@ -191,7 +186,7 @@ label.</p>
 <span class="sig-prename descclassname"><span class="pre">pet_salon.plot.</span></span><span class="sig-name descname"><span class="pre">get_color</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">label</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/pet_salon/plot.html#get_color"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.plot.get_color" title="Link to this definition"></a></dt>
 <dd><p>Get a color associated to a label.</p>
 <p>EXAMPLES:</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span> <span class="nn">pet_salon.plot</span> <span class="kn">import</span> <span class="n">get_color</span>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">pet_salon.plot</span><span class="w"> </span><span class="kn">import</span> <span class="n">get_color</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">get_color</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
 <span class="p">(</span><span class="mf">1.0</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">)</span>
 </pre></div>
@@ -208,17 +203,17 @@ You can also set <cite>fill</cite> to a dictionary or a function that sends labe
 colors can be chosen for each polytope in the union.</p>
 <p>EXAMPLES:</p>
 <p>Two dimensional examples:</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span> <span class="nn">pet_salon</span> <span class="kn">import</span> <span class="n">PolytopeUnions</span>
-<span class="n">sage</span><span class="p">:</span> <span class="kn">from</span> <span class="nn">pet_salon.plot</span> <span class="kn">import</span> <span class="n">plot_polytope_union</span>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">pet_salon</span><span class="w"> </span><span class="kn">import</span> <span class="n">PolytopeUnions</span>
+<span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">pet_salon.plot</span><span class="w"> </span><span class="kn">import</span> <span class="n">plot_polytope_union</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">union</span> <span class="o">=</span> <span class="n">PolytopeUnions</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="n">QQ</span><span class="p">)</span><span class="o">.</span><span class="n">an_element</span><span class="p">()</span>
 <span class="n">sage</span><span class="p">:</span> <span class="c1"># Random cached colors:</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">plot_polytope_union</span><span class="p">(</span><span class="n">union</span><span class="p">)</span> <span class="c1"># not tested</span>
 <span class="n">sage</span><span class="p">:</span> <span class="c1"># Chosen colors:</span>
-<span class="n">sage</span><span class="p">:</span> <span class="n">plot_polytope_union</span><span class="p">(</span><span class="n">union</span><span class="p">,</span> <span class="n">fill</span><span class="o">=</span><span class="p">{</span><span class="mi">0</span><span class="p">:</span><span class="s1">&#39;red&#39;</span><span class="p">,</span> <span class="mi">1</span><span class="p">:</span><span class="s1">&#39;blue&#39;</span><span class="p">},</span> <span class="n">axes</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="c1"># not tested</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">plot_polytope_union</span><span class="p">(</span><span class="n">union</span><span class="p">,</span> <span class="n">fill</span><span class="o">=</span><span class="p">{</span><span class="mi">0</span><span class="p">:</span><span class="s1">'red'</span><span class="p">,</span> <span class="mi">1</span><span class="p">:</span><span class="s1">'blue'</span><span class="p">},</span> <span class="n">axes</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="c1"># not tested</span>
 </pre></div>
 </div>
 <p>Three dimensional example:</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span> <span class="nn">pet_salon</span> <span class="kn">import</span> <span class="n">PolytopeUnions</span>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">pet_salon</span><span class="w"> </span><span class="kn">import</span> <span class="n">PolytopeUnions</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">union</span> <span class="o">=</span> <span class="n">PolytopeUnions</span><span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="n">QQ</span><span class="p">)</span><span class="o">.</span><span class="n">an_element</span><span class="p">()</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">plot_polytope_union</span><span class="p">(</span><span class="n">union</span><span class="p">)</span> <span class="c1"># not tested</span>
 </pre></div>
@@ -230,10 +225,10 @@ colors can be chosen for each polytope in the union.</p>
 <span class="sig-prename descclassname"><span class="pre">pet_salon.plot.</span></span><span class="sig-name descname"><span class="pre">set_color</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">label</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">color</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/pet_salon/plot.html#set_color"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pet_salon.plot.set_color" title="Link to this definition"></a></dt>
 <dd><p>Set the color associated to a label to the provided color.</p>
 <p>EXAMPLES:</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span> <span class="nn">pet_salon.plot</span> <span class="kn">import</span> <span class="n">get_color</span><span class="p">,</span> <span class="n">set_color</span>
-<span class="n">sage</span><span class="p">:</span> <span class="n">set_color</span><span class="p">(</span><span class="s1">&#39;g&#39;</span><span class="p">,</span> <span class="s1">&#39;green&#39;</span><span class="p">)</span>
-<span class="n">sage</span><span class="p">:</span> <span class="n">get_color</span><span class="p">(</span><span class="s1">&#39;g&#39;</span><span class="p">)</span>
-<span class="s1">&#39;green&#39;</span>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">pet_salon.plot</span><span class="w"> </span><span class="kn">import</span> <span class="n">get_color</span><span class="p">,</span> <span class="n">set_color</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">set_color</span><span class="p">(</span><span class="s1">'g'</span><span class="p">,</span> <span class="s1">'green'</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">get_color</span><span class="p">(</span><span class="s1">'g'</span><span class="p">)</span>
+<span class="s1">'green'</span>
 </pre></div>
 </div>
 </dd></dl>
